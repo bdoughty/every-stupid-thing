@@ -1,13 +1,13 @@
 song_key,song_title,is_cover,n_plays,n_shows,first_played,last_played,album,n_videos
-This Year,This Year,False,851,851,2004-10-04,2026-11-21,The Sunset Tree,133
-No Children,No Children,False,806,806,2002-10-23,2026-11-21,Tallahassee,144
+This Year,This Year,False,852,852,2004-10-04,2026-11-24,The Sunset Tree,133
+No Children,No Children,False,807,807,2002-10-23,2026-11-24,Tallahassee,144
 Up the Wolves,Up the Wolves,False,565,565,2005-03-23,2026-11-19,The Sunset Tree,69
 Dance Music,Dance Music,False,330,330,2004-04-08,2026-11-19,The Sunset Tree,50
-You or Your Memory,You or Your Memory,False,320,320,2005-04-28,2026-11-19,The Sunset Tree,19
+You or Your Memory,You or Your Memory,False,321,321,2005-04-28,2026-11-24,The Sunset Tree,19
 Woke Up New,Woke Up New,False,295,294,2006-06-13,2026-10-10,Get Lonely,34
 Love Love Love,Love Love Love,False,282,281,2004-10-11,2026-11-19,The Sunset Tree,29
 The Diaz Brothers,The Diaz Brothers,False,279,279,2012-01-19,2026-11-19,Transcendental Youth,15
-See America Right,See America Right,False,269,269,2002-10-10,2026-11-19,Tallahassee,25
+See America Right,See America Right,False,270,270,2002-10-10,2026-11-24,Tallahassee,25
 The Best Ever Death Metal Band in Denton,The Best Ever Death Metal Band in Denton,False,239,238,2000-09-17,2026-11-18,All Hail West Texas,53
 Cry for Judas,Cry for Judas,False,217,217,2012-07-28,2026-10-23,Transcendental Youth,15
 Game Shows Touch Our Lives,Game Shows Touch Our Lives,False,213,213,2005-06-18,2026-05-15,Tallahassee,15
@@ -15,15 +15,15 @@ Cotton,Cotton,False,204,204,2003-02-06,2026-10-12,We Shall All Be Healed,13
 Palmcorder Yajna,Palmcorder Yajna,False,195,195,2002-10-10,2026-04-14,We Shall All Be Healed,16
 Damn These Vampires,Damn These Vampires,False,188,188,2011-03-24,2026-11-15,All Eternals Deck,13
 Heretic Pride (Song),Heretic Pride (Song),False,186,185,2007-11-29,2026-11-16,Heretic Pride,6
+You Were Cool,You Were Cool,False,183,183,2010-07-31,2026-11-24,Unreleased,33
 Hast Thou Considered the Tetrapod,Hast Thou Considered the Tetrapod,False,183,183,2004-04-08,2026-11-19,The Sunset Tree,21
-You Were Cool,You Were Cool,False,182,182,2010-07-31,2026-10-23,Unreleased,33
 Jenny,Jenny,False,182,182,2001-06-23,2026-10-11,All Hail West Texas,24
 Spent Gladiator 2,Spent Gladiator 2,False,177,177,2012-03-24,2024-08-04,Transcendental Youth,5
 Amy AKA Spent Gladiator 1,Amy AKA Spent Gladiator 1,False,173,173,2012-10-09,2026-11-20,Transcendental Youth,15
 Southwood Plantation Road,Southwood Plantation Road,False,166,166,2002-11-13,2026-11-16,Tallahassee,12
 Broom People,Broom People,False,161,161,2004-04-08,2026-11-19,The Sunset Tree,17
 In the Craters on the Moon,In the Craters on the Moon,False,159,159,2007-09-20,2026-04-06,Heretic Pride,14
-Younger,Younger,False,155,155,2018-02-26,2026-11-18,In League with Dragons,2
+Younger,Younger,False,156,156,2018-02-26,2026-11-24,In League with Dragons,2
 Wear Black,Wear Black,False,151,151,2017-05-19,2024-08-09,Goths,11
 Going to Georgia,Going to Georgia,False,148,148,1994-08-18,2026-06-25,Zopilote Machine,14
 Wild Sage,Wild Sage,False,148,148,2006-06-13,2026-11-15,Get Lonely,17
@@ -32,17 +32,17 @@ In Memory of Satan,In Memory of Satan,False,144,144,2012-01-19,2026-04-19,Transc
 Sax Rohmer Number 1,Sax Rohmer Number 1,False,142,142,2008-02-23,2026-11-15,Heretic Pride,6
 Lion's Teeth,Lion's Teeth,False,137,137,2004-08-20,2026-11-19,The Sunset Tree,11
 Song for Dennis Brown,Song for Dennis Brown,False,137,137,2005-03-23,2026-11-19,The Sunset Tree,6
+Liza Forever Minnelli,Liza Forever Minnelli,False,136,136,2010-05-16,2026-11-24,All Eternals Deck,7
 San Bernardino,San Bernardino,False,135,135,2008-02-23,2023-12-08,Heretic Pride,19
-Liza Forever Minnelli,Liza Forever Minnelli,False,135,135,2010-05-16,2026-11-21,All Eternals Deck,7
 International Small Arms Traffic Blues,International Small Arms Traffic Blues,False,132,132,2002-11-03,2026-10-21,Tallahassee,7
-Tallahassee (Song),Tallahassee (Song),False,130,130,2002-10-04,2026-11-20,Tallahassee,7
+Tallahassee (Song),Tallahassee (Song),False,131,131,2002-10-04,2026-11-24,Tallahassee,7
 Moon Over Goldsboro,Moon Over Goldsboro,False,128,128,2006-08-21,2026-10-14,Get Lonely,7
 Ezekiel 7 and the Permanent Efficacy of Grace,Ezekiel 7 and the Permanent Efficacy of Grace,False,128,128,2009-10-09,2018-09-01,The Life of the World to Come,9
 Have to Explode,Have to Explode,False,126,126,2008-03-15,2026-11-16,Tallahassee,5
 Harlem Roulette,Harlem Roulette,False,126,126,2011-10-28,2026-06-26,Transcendental Youth,4
 Andrew Eldritch Is Moving Back to Leeds,Andrew Eldritch Is Moving Back to Leeds,False,125,125,2017-02-22,2026-10-22,Goths,4
+Southwestern Territory,Southwestern Territory,False,124,124,2014-06-11,2026-11-24,Beat the Champ,7
 Color in Your Cheeks,Color in Your Cheeks,False,124,124,2002-03-07,2026-10-08,All Hail West Texas,12
-Southwestern Territory,Southwestern Territory,False,123,123,2014-06-11,2026-11-15,Beat the Champ,7
 The Young Thousands,The Young Thousands,False,123,123,2003-09-26,2026-10-10,We Shall All Be Healed,5
 Foreign Object,Foreign Object,False,122,122,2015-04-02,2024-10-15,Beat the Champ,9
 Lakeside View Apartments Suite,Lakeside View Apartments Suite,False,122,122,2012-03-24,2026-07-10,Transcendental Youth,3
@@ -55,10 +55,10 @@ Get Lonely (Song),Get Lonely (Song),False,108,107,2006-06-13,2019-11-17,Get Lone
 1 Samuel 15:23,1 Samuel 15:23,False,101,101,2009-09-18,2026-11-15,The Life of the World to Come,3
 Grendel's Mother,Grendel's Mother,False,101,101,1994-08-18,2026-10-19,Zopilote Machine,5
 Shadow Song,Shadow Song,False,100,100,2000-02-06,2026-10-11,The Coroner's Gambit,5
+Rain in Soho,Rain in Soho,False,99,99,2017-05-22,2026-11-24,Goths,7
 Corsican Mastiff Stride,Corsican Mastiff Stride,False,98,98,2020-12-04,2026-11-15,Getting Into Knives,2
-Rain in Soho,Rain in Soho,False,98,98,2017-05-22,2026-11-20,Goths,7
+Transcendental Youth (Song),Transcendental Youth (Song),False,97,97,2012-01-19,2026-11-24,Transcendental Youth,3
 Old College Try,Old College Try,False,97,97,2002-10-09,2026-11-16,Tallahassee,15
-Transcendental Youth (Song),Transcendental Youth (Song),False,96,96,2012-01-19,2026-11-21,Transcendental Youth,3
 Animal Mask,Animal Mask,False,94,94,2013-07-26,2026-04-13,Beat the Champ,3
 Let Me Bathe in Demonic Light,Let Me Bathe in Demonic Light,False,94,94,2021-10-27,2026-11-21,Dark in Here,3
 Psalms 40:2,Psalms 40:2,False,94,94,2009-02-24,2026-04-17,The Life of the World to Come,14
@@ -68,10 +68,10 @@ Linda Blair Was Born Innocent,Linda Blair Was Born Innocent,False,91,91,2003-01-
 Stabbed to Death Outside San Juan,Stabbed to Death Outside San Juan,False,91,91,2015-03-30,2024-07-27,Beat the Champ,5
 Steal Smoked Fish,Steal Smoked Fish,False,90,90,2009-11-11,2026-11-18,Steal Smoked Fish EP,4
 Never Quite Free,Never Quite Free,False,89,89,2011-03-25,2021-08-23,All Eternals Deck,4
-First Blood,First Blood,False,86,86,2022-08-19,2026-11-21,Bleed Out,2
-New Zion,New Zion,False,85,85,2008-02-23,2026-10-12,Heretic Pride,1
+First Blood,First Blood,False,87,87,2022-08-19,2026-11-24,Bleed Out,2
+The Recognition Scene,The Recognition Scene,False,86,86,1995-01-15,2026-11-24,Sweden,4
 The Slow Parts on Death Metal Albums,The Slow Parts on Death Metal Albums,False,85,85,2021-08-07,2024-05-24,Dark in Here,2
-The Recognition Scene,The Recognition Scene,False,85,85,1995-01-15,2026-10-07,Sweden,4
+New Zion,New Zion,False,85,85,2008-02-23,2026-10-12,Heretic Pride,1
 It Froze Me,It Froze Me,False,83,83,1996-11-11,2026-04-14,Nothing for Juice,5
 Incandescent Ruins,Incandescent Ruins,False,81,81,2021-09-16,2026-10-14,Bleed Out,2
 Before I Got There,Before I Got There,False,80,80,2021-09-17,2026-10-12,Dark in Here,0
@@ -98,7 +98,7 @@ Dark in Here (song),Dark in Here (song),False,67,67,2021-04-18,2024-08-10,Dark i
 Isaiah 45:23,Isaiah 45:23,False,66,66,2009-10-13,2026-10-22,The Life of the World to Come,8
 Birth of Serpents,Birth of Serpents,False,66,66,2011-02-23,2024-01-19,All Eternals Deck,8
 Water Tower,Water Tower,False,66,66,2024-04-16,2026-04-21,Jenny from Thebes,1
-Possum By Night,Possum By Night,False,65,65,2019-04-26,2026-11-21,In League with Dragons,2
+Possum By Night,Possum By Night,False,66,66,2019-04-26,2026-11-24,In League with Dragons,2
 Black Pear Tree,Black Pear Tree,False,65,65,2008-10-14,2026-06-26,Black Pear Tree EP,7
 California Song,California Song,False,64,64,1996-03-16,2024-02-29,Sweden,12
 Abandoned Flesh,Abandoned Flesh,False,63,63,2017-05-19,2026-11-21,Goths,3
@@ -145,9 +145,9 @@ We Do It Different on the West Coast,We Do It Different on the West Coast,False,
 Letter from Belgium,Letter from Belgium,False,49,49,2003-08-23,2024-10-11,We Shall All Be Healed,3
 Bones Don't Rust,Bones Don't Rust,False,49,49,2022-08-30,2025-11-11,Bleed Out,0
 Autoclave,Autoclave,False,48,48,2007-10-02,2026-11-18,Heretic Pride,10
+Charlie Sheen Reaches Out to the Feds,Charlie Sheen Reaches Out to the Feds,False,48,48,2026-05-15,2026-11-24,Days,0
 Dutch Orchestra Blues,Dutch Orchestra Blues,False,48,48,2002-07-24,2026-10-14,Isopanisad Radio Hour,1
 Sept 19th Triple X Love! Love!,Sept 19th Triple X Love! Love!,False,47,46,1995-01-15,2026-08-14,Sweden,1
-Charlie Sheen Reaches Out to the Feds,Charlie Sheen Reaches Out to the Feds,False,47,47,2026-05-15,2026-11-20,Days,0
 Jaipur,Jaipur,False,46,46,2001-07-19,2026-11-15,The Coroner's Gambit,2
 Jenny III,Jenny III,False,46,46,2023-10-02,2026-11-20,Jenny from Thebes,1
 Raja Vocative,Raja Vocative,False,46,46,1994-08-18,2025-12-03,"Orange Raja, Blood Royal",5
@@ -183,15 +183,15 @@ Commandante,Commandante,False,36,36,1999-01-23,2026-10-16,Devil in the Shortwave
 Going to Bogotá,Going to Bogotá,False,36,36,1996-08-10,2026-04-05,Nothing for Juice,0
 Mole,Mole,False,36,36,2004-02-20,2024-03-01,We Shall All Be Healed,3
 Waving at You,Waving at You,False,35,35,1996-01-15,2025-09-19,Nothing for Juice,3
-Orange Ball of Love,Orange Ball of Love,False,34,34,1995-04-15,2025-08-01,Zopilote Machine,1
+"No, I Can't","No, I Can't",False,34,34,1992-12-27,2026-11-24,Transmissions to Horace,0
 Whole Wide World,Whole Wide World,False,34,34,1996-03-20,2026-04-05,Sweden,0
 Murder at the 18th St. Garage,Murder at the 18th St. Garage,False,34,34,2023-10-02,2024-08-01,Jenny from Thebes,0
 New Britain,New Britain,False,34,34,2008-11-09,2025-10-04,Full Force Galesburg,0
+Orange Ball of Love,Orange Ball of Love,False,34,34,1995-04-15,2025-08-01,Zopilote Machine,1
 Alpha Double Negative: Going to Catalina,Alpha Double Negative: Going to Catalina,False,34,34,1992-12-06,2006-09-24,Songs for Petronius,0
 Going to Port Washington,Going to Port Washington,False,33,33,1996-03-21,2026-10-21,The Wedding Record,3
-Going to Queens,Going to Queens,False,33,33,1997-06-17,2026-08-21,Sweden,3
 Song for Lonely Giants,Song for Lonely Giants,False,33,33,2006-08-21,2025-11-11,Get Lonely,3
-"No, I Can't","No, I Can't",False,33,33,1992-12-27,2026-11-18,Transmissions to Horace,0
+Going to Queens,Going to Queens,False,33,33,1997-06-17,2026-08-21,Sweden,3
 Pure Gold,Pure Gold,False,33,33,1994-08-18,2014-04-17,Songs About Fire,1
 Hostages,Hostages,False,33,33,2022-08-30,2023-08-08,Bleed Out,1
 Transjordanian Blues,Transjordanian Blues,False,32,32,2001-07-19,2025-10-02,On Juhu Beach,2
@@ -202,39 +202,39 @@ Seeing Daylight,Seeing Daylight,False,32,32,1995-04-20,2017-09-08,Beautiful Rat 
 Rocks in My Pockets,Rocks in My Pockets,False,32,32,2025-10-03,2026-10-14,Through This Fire Across From Peter Balkan,0
 Going to Kansas,Going to Kansas,False,31,31,1992-07-22,2024-01-23,The Hound Chronicles,3
 Going Invisible 2,Going Invisible 2,False,31,31,2019-05-01,2025-11-30,In League with Dragons,2
-Training Montage,Training Montage,False,30,30,2022-08-19,2026-11-15,Bleed Out,2
+Crying on Eddie Nash's Grave,Crying on Eddie Nash's Grave,False,31,31,2026-08-07,2026-11-24,Days,0
 The Legend of Chavo Guerrero,The Legend of Chavo Guerrero,False,30,29,2015-04-02,2024-08-09,Beat the Champ,3
 Extraction Point,Extraction Point,False,30,30,2022-08-25,2024-08-04,Bleed Out,0
 Great Pirates,Great Pirates,False,30,30,2025-09-17,2026-11-21,Jenny from Thebes,0
 Going to Jamaica,Going to Jamaica,False,30,30,1994-08-22,2025-11-06,Taking the Dative,1
 Doc Gooden,Doc Gooden,False,30,30,2019-11-10,2026-10-12,In League with Dragons,1
-Crying on Eddie Nash's Grave,Crying on Eddie Nash's Grave,False,30,30,2026-08-07,2026-10-23,Days,0
+Training Montage,Training Montage,False,30,30,2022-08-19,2026-11-15,Bleed Out,2
 Wolf Count,Wolf Count,False,29,29,2021-04-19,2024-01-24,Getting Into Knives,2
 Horseradish Road,Horseradish Road,False,29,29,1998-04-11,2026-05-22,The Coroner's Gambit,2
 Going to Palestine,Going to Palestine,False,29,29,1994-08-22,2026-10-19,Unreleased,2
 Neon Orange Glimmer Song,Neon Orange Glimmer Song,False,29,29,1995-04-12,2022-09-20,Sweden,0
+Song for Layne Staley,Song for Layne Staley,False,29,29,2026-08-07,2026-11-24,Days,0
 Rotten Stinking Mouthpiece,Rotten Stinking Mouthpiece,False,29,29,2011-04-08,2025-12-14,All Survivors Pack,6
 Choked Out,Choked Out,False,29,29,2014-07-25,2026-10-18,Beat the Champ,1
-Song for My Stepfather,Song for My Stepfather,False,28,28,2004-05-26,2026-10-14,Unreleased,2
 Black Molly,Black Molly,False,28,28,1996-09-02,2023-04-18,In Release City,1
+Hair Match,Hair Match,False,28,28,2021-04-19,2026-11-24,Beat the Champ,1
+Song for My Stepfather,Song for My Stepfather,False,28,28,2004-05-26,2026-10-14,Unreleased,2
 See America Right (Song),See America Right (Song),False,28,28,2002-10-23,2012-01-31,Tallahassee,1
-Song for Layne Staley,Song for Layne Staley,False,28,28,2026-08-07,2026-11-19,Days,0
-West Country Dream,West Country Dream,False,27,27,1997-06-14,2014-05-02,Full Force Galesburg,1
-Hair Match,Hair Match,False,27,27,2021-04-19,2026-11-21,Beat the Champ,1
-Onions,Onions,False,27,27,2000-02-17,2026-05-31,The Coroner's Gambit,0
 Genesis 3:23,Genesis 3:23,False,27,27,2009-08-21,2026-06-25,The Life of the World to Come,2
-Idylls of the King,Idylls of the King,False,26,26,2007-04-03,2026-11-16,Tallahassee,0
+West Country Dream,West Country Dream,False,27,27,1997-06-14,2014-05-02,Full Force Galesburg,1
+Onions,Onions,False,27,27,2000-02-17,2026-05-31,The Coroner's Gambit,0
+Days (song),Days (song),False,26,26,2026-08-08,2026-11-24,Days,0
 Your Bandage,Your Bandage,False,26,26,2025-11-29,2026-11-20,Through This Fire Across From Peter Balkan,0
 Steal Smoked Fish (Song),Steal Smoked Fish (Song),False,26,26,2012-10-09,2016-09-26,Steal Smoked Fish EP,3
 The House That Dripped Blood,The House That Dripped Blood,False,26,26,2003-02-01,2026-11-16,Tallahassee,1
 Attention All Pickpockets,Attention All Pickpockets,False,26,26,2007-06-17,2025-09-17,Letter from Belgium EP,1
+Idylls of the King,Idylls of the King,False,26,26,2007-04-03,2026-11-16,Tallahassee,0
 Fishing Boat,Fishing Boat,False,26,26,2025-11-29,2026-08-22,Through This Fire Across From Peter Balkan,0
 Chanson du Bon Chose,Chanson du Bon Chose,False,25,25,1997-06-22,2025-09-29,Nine Black Poppies EP,1
-Masher,Masher,False,25,25,1996-11-22,2022-07-15,Full Force Galesburg,1
 Ox Baker Triumphant,Ox Baker Triumphant,False,25,25,2008-12-18,2026-11-18,Babylon Springs EP,2
-Peru,Peru,False,25,25,2025-11-22,2026-06-26,Through This Fire Across From Peter Balkan,0
+Masher,Masher,False,25,25,1996-11-22,2022-07-15,Full Force Galesburg,1
 Dark as a Dungeon,Dark as a Dungeon,True,25,25,2012-09-01,2024-10-07,Unreleased,4
-Days (song),Days (song),False,25,25,2026-08-08,2026-11-20,Days,0
+Peru,Peru,False,25,25,2025-11-22,2026-06-26,Through This Fire Across From Peter Balkan,0
 Fire Editorial,Fire Editorial,False,25,25,2015-05-26,2024-08-03,Beat the Champ,0
 Ripple,Ripple,True,24,24,2012-11-30,2025-08-10,Unreleased,3
 Jam Eater Blues (Song),Jam Eater Blues (Song),False,24,24,1999-10-09,2026-10-10,Jam Eater Blues EP,2
@@ -250,19 +250,19 @@ Half Dead,Half Dead,False,23,23,2006-06-09,2009-02-05,Get Lonely,4
 Poltergeist,Poltergeist,False,22,22,1998-04-04,2022-11-11,Unreleased,2
 Ontario,Ontario,False,22,22,1996-08-30,2026-04-19,Full Force Galesburg,1
 Tulsa Imperative,Tulsa Imperative,False,22,21,1995-04-20,2026-10-12,Unreleased,0
-The River Song,The River Song,False,22,22,1992-10-01,2023-07-07,Martial Arts Weekend,1
+Last Day,Last Day,False,22,22,2026-08-07,2026-11-24,Days,0
 Dawn of Revelation,Dawn of Revelation,False,22,22,2025-11-29,2026-06-26,Through This Fire Across From Peter Balkan,0
 The Coroner's Gambit (Song),The Coroner's Gambit (Song),False,22,22,2007-09-30,2026-05-24,The Coroner's Gambit,2
-Alpha in Tauris,Alpha in Tauris,False,22,22,1997-06-21,2026-11-16,Zopilote Machine,1
+The River Song,The River Song,False,22,22,1992-10-01,2023-07-07,Martial Arts Weekend,1
 We Were Patriots,We Were Patriots,False,22,22,1998-02-06,2026-11-21,The Coroner's Gambit,0
 Palmcorder Yajna (Song),Palmcorder Yajna (Song),False,22,22,2002-11-01,2012-12-16,We Shall All Be Healed,1
 Pure Milk,Pure Milk,False,22,22,1999-10-09,2026-11-15,Hot Garden Stomp,4
+Alpha in Tauris,Alpha in Tauris,False,22,22,1997-06-21,2026-11-16,Zopilote Machine,1
 Song for Black Sabbath's Second North American Tour,Song for Black Sabbath's Second North American Tour,False,22,22,2014-01-19,2026-04-11,Unreleased,1
-Going to Alaska,Going to Alaska,False,21,21,1998-02-07,2025-09-27,Taboo VI: The Homecoming,2
-Last Day,Last Day,False,21,21,2026-08-07,2026-11-21,Days,0
-My Favorite Things,My Favorite Things,False,21,21,1996-02-26,2024-12-09,Unreleased,0
-Itzcuintli-Totzli Days,Itzcuintli-Totzli Days,False,21,21,1997-07-16,2024-08-04,Beautiful Rat Sunset,0
 An Antidote for Strychnine,An Antidote for Strychnine,False,21,21,2019-08-30,2023-07-13,In League with Dragons,0
+My Favorite Things,My Favorite Things,False,21,21,1996-02-26,2024-12-09,Unreleased,0
+Going to Alaska,Going to Alaska,False,21,21,1998-02-07,2025-09-27,Taboo VI: The Homecoming,2
+Itzcuintli-Totzli Days,Itzcuintli-Totzli Days,False,21,21,1997-07-16,2024-08-04,Beautiful Rat Sunset,0
 Narakaloka,Narakaloka,False,21,21,1997-12-06,2025-08-10,New Asian Cinema,2
 Blueberry Frost,Blueberry Frost,False,21,21,1996-11-07,2024-03-01,Nothing for Juice,0
 One Fine Day,One Fine Day,True,21,21,1994-08-18,2020-02-22,Unreleased,5
@@ -283,26 +283,26 @@ Azo Tle Nelli in Tlalticpac?,Azo Tle Nelli in Tlalticpac?,False,19,19,1996-03-16
 Song for the Julian Calendar,Song for the Julian Calendar,False,19,19,1997-06-17,2026-05-28,Full Force Galesburg,0
 Cleaning Crew,Cleaning Crew,False,19,19,2023-10-02,2024-08-03,Jenny from Thebes,1
 Ghosts,Ghosts,False,19,19,1996-03-23,2026-10-07,"Hail and Farewell, Gothenburg",4
-Suedehead,Suedehead,True,18,18,2008-10-14,2008-11-09,Unreleased,4
+Going to Bristol,Going to Bristol,False,18,18,1995-01-15,2023-12-08,Zopilote Machine,7
 Picture of My Dress,Picture of My Dress,False,18,18,2019-09-28,2026-05-26,Getting Into Knives,0
 Paid in Cocaine,Paid in Cocaine,False,18,18,2017-04-12,2017-11-18,Goths,1
 1 John 4:16,1 John 4:16,False,18,18,2008-10-20,2026-04-21,The Life of the World to Come,3
-Going to Bristol,Going to Bristol,False,18,18,1995-01-15,2023-12-08,Zopilote Machine,7
+Suedehead,Suedehead,True,18,18,2008-10-14,2008-11-09,Unreleased,4
 The Hot Garden Stomp,The Hot Garden Stomp,False,18,18,1992-12-06,2022-09-04,Hot Garden Stomp,0
+Running Away with What Freud Said,Running Away with What Freud Said,False,18,18,2002-03-08,2026-11-24,Taboo VI: The Homecoming,2
 Age of Kings,Age of Kings,False,18,18,2011-03-29,2011-06-24,All Eternals Deck,1
-Yoga,Yoga,False,17,17,1998-04-11,2024-10-16,Devil in the Shortwave,0
 Family Happiness,Family Happiness,False,17,17,1998-02-06,2024-07-24,The Coroner's Gambit,3
-Candlebox,Candlebox,False,17,17,2026-08-08,2026-10-23,Days,0
+Going to Cleveland,Going to Cleveland,False,17,17,1992-12-27,2025-11-06,Transmissions to Horace,0
 Infidelity (Song),Infidelity (Song),False,17,17,1995-09-21,2010-10-23,Infidelity,0
 I Corinthians 13: 8-10,I Corinthians 13: 8-10,False,17,17,1996-01-15,2008-03-01,Nothing for Juice,1
 No More Tears,No More Tears,False,17,17,2018-05-27,2019-11-24,Marsh Witch Visions,1
 The Boys Are Back in Town,The Boys Are Back in Town,True,17,17,2004-03-27,2018-04-15,Unreleased,4
 Cutter,Cutter,False,17,17,1997-04-04,2026-05-23,Unreleased,1
 Design Your Own Container Garden,Design Your Own Container Garden,False,17,17,2006-06-09,2026-11-18,See America Right EP,0
+Yoga,Yoga,False,17,17,1998-04-11,2024-10-16,Devil in the Shortwave,0
 You're in Maya,You're in Maya,False,17,17,1999-01-27,2026-10-10,Unreleased,4
-Going to Cleveland,Going to Cleveland,False,17,17,1992-12-27,2025-11-06,Transmissions to Horace,0
 Through This Fire,Through This Fire,False,17,17,2026-08-08,2026-11-20,Through This Fire Across From Peter Balkan,0
-Running Away with What Freud Said,Running Away with What Freud Said,False,17,17,2002-03-08,2026-11-15,Taboo VI: The Homecoming,2
+Candlebox,Candlebox,False,17,17,2026-08-08,2026-10-23,Days,0
 Solidarity Forever,Solidarity Forever,True,16,16,2016-12-16,2025-11-22,Unreleased,5
 Marduk T-Shirt Men's Room Incident,Marduk T-Shirt Men's Room Incident,False,16,16,2008-02-26,2014-04-15,Heretic Pride,2
 Mark On You,Mark On You,False,16,16,2022-08-19,2023-02-18,Bleed Out,1
@@ -358,28 +358,28 @@ Song for Dana Plato,Song for Dana Plato,False,11,11,2009-11-21,2014-04-15,Songs 
 The Destruction of the Kola Superdeep Borehole Tower,The Destruction of the Kola Superdeep Borehole Tower,False,11,11,2021-08-06,2021-10-20,Dark in Here,0
 Columns Pillars Steps,Columns Pillars Steps,False,11,11,2009-03-18,2009-04-06,Moon Colony Bloodbath,2
 Going to Lebanon,Going to Lebanon,False,11,11,1992-12-06,2022-04-28,Zopilote Machine,1
-Standard Bitter Love Song Number 4,Standard Bitter Love Song Number 4,False,11,11,1992-07-22,2006-08-22,The Hound Chronicles,0
+Pale Green Things,Pale Green Things,False,11,11,2005-05-08,2026-11-24,The Sunset Tree,1
 Going to Michigan,Going to Michigan,False,11,11,2000-03-05,2026-05-22,Martial Arts Weekend,0
 We Shall All Be Healed (Song),We Shall All Be Healed (Song),False,11,11,2010-06-15,2019-11-15,Unreleased,0
 Pet Politics,Pet Politics,True,11,11,2005-06-23,2019-08-08,The Believer 2005 CD,2
-Distant Stations,Distant Stations,False,11,11,2007-06-17,2026-05-17,All Hail West Texas,0
+Standard Bitter Love Song Number 4,Standard Bitter Love Song Number 4,False,11,11,1992-07-22,2006-08-22,The Hound Chronicles,0
 Nine Black Poppies,Nine Black Poppies,False,11,11,1997-11-14,2025-08-11,Nine Black Poppies EP,1
+Distant Stations,Distant Stations,False,11,11,2007-06-17,2026-05-17,All Hail West Texas,0
 Un Rêve Plus Long Que la Nuit,Un Rêve Plus Long Que la Nuit,False,11,11,1995-01-15,2025-09-29,Gold Kiss Gala: I'll Wed You,4
 Heel Turn 1,Heel Turn 1,False,10,10,2014-01-19,2026-11-18,Unreleased,2
-Here I Am,Here I Am,True,10,10,2008-10-24,2025-12-03,Unreleased,0
 The Irony Engine,The Irony Engine,True,10,10,1996-03-16,2007-05-11,Unreleased,0
-Same as Cash,Same as Cash,False,10,10,2023-09-19,2026-11-20,Jenny from Thebes,0
+Here I Am,Here I Am,True,10,10,2008-10-24,2025-12-03,Unreleased,0
 How I Left the Ministry,How I Left the Ministry,False,10,10,2002-07-24,2010-10-23,Undercard,0
-Going to Mexico,Going to Mexico,False,10,10,1992-07-18,2009-03-21,The Hound Chronicles,0
-Night of the Mules,Night of the Mules,False,10,10,1996-03-23,2024-05-25,Chile de Árbol,1
 Doctor Wu,Doctor Wu,True,10,10,1996-03-14,2011-06-16,Unreleased,1
+Night of the Mules,Night of the Mules,False,10,10,1996-03-23,2024-05-25,Chile de Árbol,1
+Same as Cash,Same as Cash,False,10,10,2023-09-19,2026-11-20,Jenny from Thebes,0
 Insurance Fraud Number 2,Insurance Fraud Number 2,False,10,10,2007-06-17,2019-05-15,The Coroner's Gambit,0
 Song for Sasha Banks,Song for Sasha Banks,False,10,10,2018-08-30,2018-09-13,Song for Sasha Banks,1
 Genesis 19:1-2,Genesis 19:1-2,False,10,10,2004-07-17,2025-09-19,Devil in the Shortwave,0
 Third Snow Song,Third Snow Song,False,10,10,1996-01-18,2025-11-29,Philyra,3
 Tianchi Lake,Tianchi Lake,False,10,10,2013-06-03,2019-11-24,Heretic Pride,2
 For the Krishnacore Bands,For the Krishnacore Bands,False,10,10,2017-07-03,2025-12-14,Unreleased,5
-Pale Green Things,Pale Green Things,False,10,10,2005-05-08,2026-11-21,The Sunset Tree,1
+Going to Mexico,Going to Mexico,False,10,10,1992-07-18,2009-03-21,The Hound Chronicles,0
 Going to Utrecht,Going to Utrecht,False,10,10,2001-08-03,2026-10-14,Nine Black Poppies EP,0
 The New Hydra Collection,The New Hydra Collection,False,9,9,2021-08-07,2022-09-11,Dark in Here,0
 Feed This End,Feed This End,False,9,9,1992-12-06,2022-08-31,Hot Garden Stomp,0

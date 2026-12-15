@@ -4138,7 +4138,7 @@ show_id,date,song_key,played,p_baseline,p_model
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,I Hear the Planets,False,4.748119982100112e-21,0.0011309398654307794
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,I Know You've Come to Take My Toys Away,False,9.828336041913195e-09,0.00259169118890352
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,"I Love You, Let's Light Ourselves on Fire",False,5.373524296849083e-24,0.0012648856664181473
-"2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,I Might Compare,False,2.2347048893411173e-21,0.0011424241165032397
+"2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,I Might Compare,False,2.2347048893411173e-21,0.0011424241165032387
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,I Will Grab You by the Ears,False,0.055424572889376175,0.03976007902962109
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,I've Got the Sex,False,0.09374446978326947,0.0783128976564568
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,"Ice Cream, Cobra Man",False,2.8848888980482655e-15,0.001876876051757101
@@ -168627,3 +168627,701 @@ show_id,date,song_key,played,p_baseline,p_model
 "2026-11-21_-_The_Fillmore_-_Night_Six:_Closers_-_San_Francisco,_CA",2026-11-21,Your Bandage,False,0.11537706290830373,0.09300723149615153
 "2026-11-21_-_The_Fillmore_-_Night_Six:_Closers_-_San_Francisco,_CA",2026-11-21,Your Belgian Things,False,0.016304048097864055,0.016021759062980125
 "2026-11-21_-_The_Fillmore_-_Night_Six:_Closers_-_San_Francisco,_CA",2026-11-21,Your Daddy Loves You,False,4.8724911513016e-13,0.00242221256656917
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,02-75,False,4.333179058907078e-29,0.0008316900257817753
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,1 John 4:16,False,0.0017806267741787703,0.00911293438987062
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,1 Samuel 15:23,False,0.047581166916746145,0.0529918640594363
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,15-2,False,1.2488275911768952e-42,0.0005732025266957462
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,25,False,1.7661089165080884e-42,0.0005786848850120679
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Abandoned Flesh,False,0.06701341671572934,0.10173176359580044
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Abandoning My Father Talking Blues,False,0.05829816698399096,0.0768070826072884
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Absolute Lithops Effect,False,0.054394113190119796,0.06212861893607071
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Adultery,False,7.51219652936933e-05,0.004670747747124603
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Against Agamemnon,False,7.744096308246774e-07,0.003787106119215015
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Against Pollution,False,0.15096650562564745,0.03598387170727383
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Age of Kings,False,1.059677521819737e-26,0.0011158500001620024
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Agemo's Hoops,False,2.8690523993196186e-42,0.0006001768935279176
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Aisles,False,3.4264582950566897e-40,0.0006862621474356483
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alabama Nova,False,1.0859745242935351e-37,0.0006591079902680466
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alibi,False,4.8311677415068785e-17,0.001544937991916065
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,All Devils Here Now,False,3.931334416765278e-08,0.002922525714021422
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,All Frosting,False,8.058151764793281e-39,0.0007131126866750544
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,All for the Best,False,5.559750757131328e-08,0.0040933350209632294
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,All of You,False,4.546194995133487e-13,0.002408966918968314
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Aquae,False,2.31186138921866e-40,0.0006015716337937323
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Chum Gatherer,False,0.05075150206865156,0.05980654909169215
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Desperation March,False,3.931339718952687e-08,0.002511095478718344
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Double Negative: Going to Catalina,False,1.1902027553863479e-35,0.0006730510995418678
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Gelida,False,0.011265118751910034,0.012809986562503787
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Incipiens,False,0.16605570131576503,0.06275117558248759
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Negative,False,0.05094975294605591,0.045286418953596
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Omega,False,0.11573703056414957,0.05451999242989425
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Rats Nest,False,0.002410364297947788,0.009417846131705527
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha Sun Hat,False,2.255399289729243e-09,0.002227799684879332
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alpha in Tauris,False,0.050751503078311305,0.04736419056092564
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Alphabetizing,False,0.050751867800682866,0.04766625601598431
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ambivalent Landscape Z,False,1.2457753686777926e-28,0.0010453243038824824
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ambivalent Seascape Y,False,5.081625747678089e-40,0.0006291082035246041
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Amy AKA Spent Gladiator 1,False,0.5076211122306438,0.25795833950487945
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,An Antidote for Strychnine,False,8.220637626086497e-08,0.0037900892404276287
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Andrew Eldritch Is Moving Back to Leeds,False,0.3355250060051782,0.09558656714136418
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Animal Mask,False,0.0009803255698939716,0.009429825705018538
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Any Available Surface,False,2.794961165421885e-31,0.0009469724712558758
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Are Friends Electric?,False,4.995310364707581e-42,0.0006111066574584707
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Are You Cleaning Off the Stone?,False,7.064435666032353e-42,0.0006135849630534523
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Armies of the Lord,False,0.47416901824180335,0.22335912718479703
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,As Many Candles As Possible,False,1.292325246027383e-10,0.0028587503702661703
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Attention All Pickpockets,False,8.698548434774302e-05,0.005584674383379866
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Aulon Raid,False,4.911601799892191e-09,0.0034668417816493906
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Autoclave,False,0.05439537352257446,0.06606055511599274
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Azo Tle Nelli in Tlalticpac?,False,1.394995649616761e-05,0.0033099132562279822
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Baboon,False,0.044279198900755996,0.03846653568769721
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Back for Good,False,1.6210709312432565e-09,0.0033908063864821125
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bad Priestess,False,3.515137171421412e-28,0.0010749290060635712
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Badger Song,False,6.213961291319255e-29,0.0008623391647835496
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Balance,False,9.597984415931015e-12,0.0020217021733946313
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Baltimore,False,3.3459905103210865e-28,0.0008925984770399533
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Beach House,False,5.101491174832071e-31,0.0007960638676986334
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Beat the Devil,False,7.512552842905683e-05,0.0070214339815143955
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Beautiful Gas Mask,False,2.683579760613498e-10,0.0026210748228746496
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Before I Got There,False,0.07865697613927199,0.03678059101563652
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bell Swamp Connection,False,4.4910214304227544e-05,0.005521994905770974
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Billy the Kid's Dream of the Magic Shoes,False,0.0013224067844421741,0.007000126391001602
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Birth of Serpents,False,4.027290406233731e-07,0.003750085994505169
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Birthday Song (This Time Has Gone),False,4.995310364707581e-42,0.0006111066574584707
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Birthday Song: This Time Has Gone,False,2.7869582838994322e-06,0.003440934276277677
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Black Diamond,False,2.0091533185223567e-14,0.0021824677537168142
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Black Molly,False,7.45486794923357e-09,0.002489446495812805
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Black Pear Tree,False,0.0048658132782981025,0.012278938180446635
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bleed Out (song),False,0.0687284787311921,0.10512262332161879
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Blood Capsules,False,0.0015869225586236265,0.010211550940227356
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Blood Royal,False,9.248598789085772e-05,0.004839632632150476
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Blueberry Frost,False,5.796983438440902e-07,0.003057576378511333
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bluejays and Cardinals,False,4.905629822499837e-13,0.0019380175960892582
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Blues in Dallas,False,2.9487107797344635e-21,0.001163851951542464
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bones Don't Rust,False,0.0022999871073388295,0.008738154492983456
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Born Ready,False,1.2474773432734277e-05,0.004086739345678208
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bride,False,0.003399632068814784,0.01128778030676987
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Bring Our Curses Home,False,3.698149103240568e-31,0.0009485353576989546
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Brisbane Hotel Sutra,False,9.03480721723703e-23,0.0013359074975207998
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Broken To Begin With,False,0.1905067252077063,0.11830933569138836
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Broom People,False,0.08018341798372873,0.08146835830397628
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Butter Teeth,False,8.643076431184232e-38,0.0007429508918008567
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cadaver Sniffing Dog,False,0.38684989374499534,0.2208600174200386
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Calcutta,False,1.3182703085994968e-41,0.0006229003629330866
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,California Jam,False,6.14129597337765e-15,0.0020143581303803397
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,California Song,False,3.612733928931562e-07,0.003176341915804767
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Came Home Late,False,0.31051350754124435,0.1282519821409173
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Candlebox,False,0.32655247262904274,0.08628919255910465
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cao Dai Blowout,False,2.2116905713760416e-34,0.0008584581617350235
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Carmen Cicero,False,0.0018342711683376088,0.007890527310596798
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cars Song in C,False,0.05829816693988867,0.08462813940188772
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Casetino's Nursery,False,1.4716526318399703e-30,0.0007827153756574184
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Catherine Antrim’s Kid,False,2.0361849493200735e-24,0.0012475857030496344
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Chanson du Bon Chose,False,0.0002257969803227473,0.005143554814893234
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Charlie Sheen Reaches Out to the Feds,True,0.7317538377444422,0.3880665249372405
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Chason du Bon Chose,False,0.00016138954345891853,0.005227973651403438
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cheshire County,False,6.723557888865123e-06,0.003616339595304658
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Chilean Fire Barrel,False,1.5374871121084236e-42,0.0005759706245812892
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Chinese House Flowers,False,1.569651030095153e-16,0.0013600019787368685
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Chino Love Song 1979,False,9.887172394739709e-23,0.0013190493707750483
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Choked Out,False,0.07304265569610613,0.03641526037492196
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cigarettes,False,0.31051350754124435,0.1282519821409173
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Clean Slate,False,0.062497530136040806,0.1222056519604062
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cleaning Crew,False,5.635660502607364e-06,0.005717301133742152
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Clemency for the Wizard King,False,0.40674346201843026,0.2133561654114006
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cobra Tattoo,False,1.9972944583119958e-35,0.0008240113779609658
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cobscook Bay,False,3.4220214001376675e-10,0.0025568385735768345
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cold Milk Bottle,False,1.7964512491761066e-34,0.0007347572173208134
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cold at Night,False,0.020029421123991867,0.01601358917002585
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Collapsing Stars,False,0.03688326411787157,0.03042179340322416
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Color in Your Cheeks,False,0.02377707366364595,0.020031589323060456
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Columns Pillars Steps,False,2.8023718026563843e-30,0.0009629180078530817
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Commandante,False,0.02917024560081925,0.024420513227188485
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Con Todo Y Mi Tristeza,False,1.3344341683864034e-19,0.0015924588669514995
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Corsican Mastiff Stride,False,0.0733490921972443,0.07022656785323904
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cotton,False,0.0255439591310006,0.023876829032279286
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Counterfeit Florida Plates,False,4.576676185902261e-18,0.0016039478246765262
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Counting Song for Bitter Children,False,4.0210020409663347e-07,0.00414037302888269
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Crane,False,8.78784292855353e-29,0.001050888192720326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Crows,False,8.629434007847977e-05,0.005623462694298521
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cruiserweights,False,2.632195862517051e-28,0.0010483244163324913
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cry for Judas,False,0.39284748972600037,0.11363398632295628
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Crying on Eddie Nash's Grave,True,0.6166586413549436,0.17982213830216393
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cubs in Five,False,0.05439411310103653,0.05408424879855198
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cut Off Their Thumbs Number 1,False,1.2557208366140316e-15,0.0016095279339625678
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Cutter,False,0.002579584898803035,0.008411283074632939
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Damn These Vampires,False,0.11895497174660367,0.06735459061201622
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dance Music,False,0.21487566210962492,0.11473681083788262
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dark in Here (song),False,3.343697040645618e-05,0.005938159585569604
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dawn of Revelation,False,0.03945333848828677,0.01242041973505629
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Days (song),True,0.5544448341672676,0.2781017986333339
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Deianara Crush,False,0.013598528283614656,0.013938688841213576
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Design Your Own Container Garden,False,0.10567024817387047,0.06992894638259042
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Deuteronomy 2:10,False,0.02558865655482909,0.026630846478121438
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dilaudid,False,0.05831239989080181,0.07360413301112223
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dinu Lipatti's Bones,False,0.05829816704830161,0.07437700227720528
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Distant Stations,False,0.0019525857108772906,0.009217788544494811
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Doc Gooden,False,0.03676116635230482,0.029944778774299033
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dogs of Clinic 17,False,3.3459905102690318e-28,0.0010489090237080169
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Don't Take the Dogs Away,False,1.134465250947635e-22,0.0013577295986964672
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Done Bleeding,False,0.4858827926851639,0.2521322277477026
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Down Here,False,0.003171968879290746,0.008834146198884818
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Down Here Where the Bullet Bills Are,False,0.003318633128636286,0.008956222654761297
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Down to the Ark,False,1.6508642161317912e-33,0.0008855538877868105
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Downtown Seoul,False,2.071664673276267e-09,0.002232444449279281
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dragon Squeeze,False,1.0200094278827325e-15,0.0019227072886483958
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Duane Allman Slept Here,False,3.372930919639556e-13,0.00229850724858855
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Duke Ellington,False,0.0001387312743810492,0.004695006028442143
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Dutch Orchestra Blues,False,0.055446463369223695,0.026015908845126168
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Early Spring,False,1.7568387848052854e-22,0.001356583836066745
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Earth Air Water Trees,False,1.2612545714268939e-07,0.0034195509878905137
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Edvard Munch,False,5.1742232542799596e-40,0.0006422351656971856
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Elijah,False,0.0010922009023080115,0.0070201662173146094
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Emerging,False,1.0058742935738129e-30,0.0009561640710348783
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Enoch 18:14,False,5.7347551099755663e-08,0.003405923297429486
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Estate Sale Sign,False,3.4247825635809758e-09,0.002913777077764249
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ethiopians,False,0.050751502069569555,0.054475240046744956
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Etruscans,False,6.332308182706532e-12,0.0026855841807455687
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Evening in Stalingrad,False,5.262534232199809e-30,0.0008323026361269012
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Exegetic Chains,False,0.054394113103290724,0.07584084791332403
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Exit Portland Oregon,False,4.5130029568878e-33,0.0008901664530665
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Extraction Point,False,2.979478889374256e-05,0.005653713489733745
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Extreme South Number 1,False,0.00012224384313903804,0.005048330501229015
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ezekiel 7 and the Permanent Efficacy of Grace,False,2.535465312273211e-15,0.0018966638415005667
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fall of the Star High School Running Back,False,1.0118912106689212e-05,0.004201175094862231
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Family Happiness,False,2.3475614154279156e-06,0.0035548524648843158
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fault Lines,False,0.015551164543723087,0.015578608287953905
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Feed This End,False,5.566070482547358e-10,0.00199673367935298
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fire Editorial,False,1.145920432396338e-05,0.0048982413376810014
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,First Blood,True,0.13139376632930563,0.1361483849289933
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,First Few Desperate Hours,False,0.05075150622459776,0.052655338816102744
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fishing Boat,False,0.048551961634439665,0.01813627769971868
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fit Alpha Vi,False,5.0437683743048485e-40,0.0006734788367943883
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Flashing Lights,False,7.151055645891171e-20,0.0015643036123562332
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Folsom Prison Blues,False,8.007175172640507e-32,0.0009368351210977304
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,For Charles Bronson,False,0.23424870811225398,0.06033273965074725
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,For the Krishnacore Bands,False,0.0006177531679467262,0.008625685464082274
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,For the Portuguese Goth Metal Bands,False,0.02211408171232097,0.010037675859059222
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,For the Snakes,False,4.4776180564391464e-12,0.0026533631102579197
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Foreign Object,False,2.1374758815731515e-05,0.005622955975617715
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Freebird,False,7.3582631591882e-31,0.0009735108683987996
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fresh Berries for You,False,1.621071208560111e-09,0.002256417272916553
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Fresh Tattoo,False,0.00026888878700174974,0.007490340453369474
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,From TG&Y,False,0.0035607172933874503,0.010774809925032328
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,From the Lake Trials,False,4.872768628990392e-13,0.0023265509686080364
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,From the Nebraska Plant,False,1.3218405404722336e-05,0.005585177480510825
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Full Flower,False,3.357326602482985e-11,0.0019481380393366777
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Game Shows Touch Our Lives,False,0.0017004356127208718,0.009660810227841286
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Garbage Eaters,False,6.202552053471952e-38,0.0007565720937165792
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Genesis 19:1-2,False,8.051373529519896e-05,0.0053827071782577805
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Genesis 30:3,False,2.2240552569925265e-07,0.0037066314769445426
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Genesis 3:23,False,0.01448869150407541,0.012252007271225551
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Get Famous,False,2.458282588735385e-11,0.002768568641768074
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Get Lonely (Song),False,4.1712858412566785e-13,0.0020349181600190975
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Getting Into Knives (song),False,0.06894144181681325,0.10917584056824749
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ghosts,False,0.018105643924831005,0.01670297632110544
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Goblin Wizard in the Crawlspace of My Heart,False,2.120874958202363e-13,0.002344950347642144
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going Invisible 2,False,0.0007333890795235634,0.008137838595448227
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going Through Pomona,False,1.446796424403426e-38,0.0007410786498035258
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going Underground,False,2.2730974975595448e-13,0.002349862860783231
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going the Ways,False,7.731030078827925e-16,0.0019183041282404562
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Alaska,False,0.00011386362433252511,0.0050996878780905554
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Bogota,False,0.000145355185725352,0.004789287645245171
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Bogotá,False,0.0014925018417321263,0.006474651721980211
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Bolivia,False,0.013598529896480383,0.014106385543246875
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Brazil,False,1.1773221054714301e-29,0.0008253911172107378
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Bridlington,False,1.716375575673857e-31,0.0007854536906127767
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Bristol,False,1.2114800123789052e-07,0.002772434198626444
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Buffalo,False,3.785737337324189e-42,0.0006056277553217755
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to California,False,1.3384602715065194e-42,0.0005751315261013543
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Chino,False,5.222225445513717e-13,0.0015861728479849677
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Cleveland,False,0.00019824805541028965,0.005084154512145714
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Dade County,False,7.609103273208182e-24,0.0009603478086217022
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Federal Prison,False,1.0355834756816891e-16,0.0018646748305012658
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Fennario,False,0.0240229846586778,0.015435064067305944
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to France,False,1.1651973433094837e-42,0.0005711599920168709
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Georgia,False,0.0044946790340567675,0.010063410092314339
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Jamaica,False,0.00019934404941490615,0.005237621658279047
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Japan,False,3.931336570123664e-08,0.004013110487019322
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Kansas,False,7.362611966358185e-07,0.002762377164240529
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Kirby Sigston,False,1.4770631116306053e-12,0.001749311435418666
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Lebanon,False,2.9126331852683246e-11,0.0018388435507180028
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Maine,False,0.013598549342758708,0.014266157373916224
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Malibu,False,8.105360752006208e-10,0.002967045233318836
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Marrakesh,False,1.8184322083000133e-06,0.0036289713146754163
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Maryland,False,1.0695079346938914e-09,0.0021767371837616506
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Mexico,False,1.8396266578184189e-31,0.0007373248569798123
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Michigan,False,0.002403903295090081,0.008634489746637032
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Monaco,False,1.6414160866116056e-22,0.0011107381269711439
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Morocco,False,1.4788208089178646e-28,0.0007962493302059904
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Niles,False,1.932467096602744e-16,0.0018927122894322312
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Norwalk,False,1.4743553898641514e-21,0.0014384913298781286
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Palestine,False,0.03630867290345339,0.0260449819021767
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Port Washington,False,0.03785879291574082,0.028850870016882163
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Queens,False,0.011974297187252587,0.013779933199131296
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Reykjavik,False,2.0873923541879007e-30,0.0008160817809778977
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to San Diego,False,3.303596028616511e-42,0.0005768559577721235
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Santiago,False,1.0584935068862269e-22,0.0013561311180672333
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Scotland,False,0.05551572341819929,0.05315992045548169
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Some Damned English City,False,4.348670251835152e-42,0.0006093858491812583
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Spain,False,7.172630998299044e-42,0.0005826095512649111
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Spirit Lake,False,5.738104798639237e-42,0.0006123176179463043
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Tennessee,False,1.320691372905433e-32,0.0009157560203884241
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Utrecht,False,0.027201143892541378,0.0237161953598856
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Going to Wisconsin,False,1.0064216106919112e-05,0.00362711860790376
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Golden Boy,False,0.05440214620891508,0.06289523529579212
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Good Morning to All Vultures,False,0.0036436354337439293,0.011818802729852156
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Gravedigger,False,1.386420493849546e-28,0.0008314734577893263
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Great Pirates,False,0.07759830506587535,0.08635390527452222
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Green Olives,False,2.3748353654895255e-09,0.0023074947918677695
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Grendel's Mother,False,0.06248934322168749,0.028545872068990747
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Guys on Every Corner,False,2.34730804362857e-05,0.005712228507861678
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hail St. Sebastian,False,2.2496877897097037e-26,0.0011536239120844452
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hair Match,True,0.06718355537436178,0.10489160322609971
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Half Dead,False,1.4772336712277554e-31,0.0009202569918804066
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hand of Death,False,6.056079682579072e-13,0.0023575590776891255
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Handball,False,1.3607570110183547e-29,0.0008324747864700895
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Harlem Roulette,False,0.04638474237607553,0.014947994712886613
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hast Thou Considered the Tetrapod,False,0.06878490105513158,0.08074367817081989
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hatha Hill,False,0.00010639598863736418,0.004963747121913968
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Have to Explode,False,0.05291933034968456,0.06010400467795294
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,He Will Arise,False,1.2345117040654282e-23,0.0012952787632697935
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hebrews 11:40,False,0.0003795088686280559,0.0073973326754376975
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Heel Turn 1,False,0.05440694834734023,0.06941179106334709
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Heel Turn 2,False,0.0013316498493856834,0.009808862370248906
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Heights,False,2.2347602831520707e-21,0.0013859497108674695
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hello Sarah,False,0.002979680044720787,0.010390290743517943
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Hello, Old Rabbit",False,1.566776753780039e-25,0.0009358865118588207
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Heretic Pride (Song),False,0.18932922511442504,0.08316227352226817
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,High Hawk Season,False,2.9151424199200574e-13,0.002139556865781238
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Historiography,False,1.8606815788517964e-22,0.0013567606587246298
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,History of the Church (Part 1),False,1.3384602715065194e-42,0.0005751315261013543
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Home Again Garden Grove,False,3.038756100967919e-27,0.0010989172910393754
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hommel West (Onward to Tasmania),False,3.630288803032432e-21,0.0014677620024563924
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hopeful Assassins of Zeno,False,2.026338624008158e-10,0.0030927963660181234
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Horse and Master,False,8.78784292855353e-29,0.001050888192720326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Horseradish Road,False,0.002458611721565721,0.008446453025436665
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hospital Reaction Shot,False,4.1777653701411876e-12,0.00264713107836745
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hostages,False,3.2661356640464914e-07,0.004133014481707075
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,How I Left the Ministry,False,3.345993077108873e-28,0.000925260893028512
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,How to Embrace a Swamp Creature,False,0.0002329092829261226,0.005646397864926187
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,I Corinthians 13: 8-10,False,2.8743226453796834e-33,0.0007443415543021071
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,I Hear the Planets,False,1.8671697013616418e-28,0.000829707312672324
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,I Know You've Come to Take My Toys Away,False,3.864934193205481e-16,0.0013787417907840892
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"I Love You, Let's Light Ourselves on Fire",False,2.113106196648693e-31,0.0009514025150339837
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,I Might Compare,False,8.787842928554027e-29,0.0008372366704156632
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,I Will Grab You by the Ears,False,1.1001880465159167e-06,0.0048670645274093375
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,I've Got the Sex,False,0.02898589339090827,0.018511387781644337
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Ice Cream, Cobra Man",False,0.00017632977415856074,0.005963209776120046
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Idylls of the King,False,0.051061792938309564,0.05485834764681246
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Idylls of the Kings,False,3.307792209019461e-24,0.0010734316214609386
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"If England Were What England Seems, Then We Would Only Have Our Dreams",False,1.5379646785061933e-39,0.0006386516208739224
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,If You See Light,False,1.0922887597348959e-08,0.0027071758881335108
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Improv Song,False,3.6236338321425066e-30,0.0009949423219323336
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In Corolla,False,2.584212667353632e-26,0.0010632615402674486
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In League With Dragons,False,2.6510936977460992e-14,0.002199496914338362
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In League with Dragons (song),False,0.0025151982508982173,0.009486079925063734
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In Memory of Satan,False,0.002852771985936167,0.010025121330539264
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In the Cane Fields,False,6.996278212749707e-14,0.0014928777488549447
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In the Craters of the Moon,False,3.491726389595298e-23,0.0013259601326687655
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In the Craters on the Moon,False,0.0007399564957040553,0.008592369599873972
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In the Hidden Places,False,0.0003194340013050075,0.005745070582496599
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,In the Shadow of the Western Hills,False,6.182828089619332e-25,0.0011940125094965668
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Incandescent Ruins,False,0.032151740975431976,0.036533138703605424
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Infidelity (Song),False,3.3459948473866756e-28,0.0008349111332974534
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Insurance Fraud Number 2,False,7.49381427895912e-14,0.0017955646710119894
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,International Small Arms Traffic Blues,False,0.03670928153158724,0.033748114685568716
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Isaiah 45:23,False,0.07334729812254313,0.04193012223904597
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Island Garden Song,False,5.637758578709804e-05,0.0048693815705132355
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,It Froze Me,False,0.0010494704846302993,0.007159329754188362
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,It's All Here in Brownsville,False,3.9316737570214467e-08,0.002884506814469443
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Italian Guns,False,3.742339682805903e-23,0.00132754485987563
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Itzcuintli-Totzli Days,False,5.941581628935134e-06,0.003678711212882717
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jailbreak,False,2.1638207453682614e-28,0.0010678971155862551
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jaipur,False,0.04735989272039466,0.04549667513991411
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jam Eater Blues,False,4.010940359827856e-23,0.0013315961556617237
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jam Eater Blues (Song),False,0.020957485038669718,0.01920382033374234
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jeff Davis County Blues,False,2.083146697023426e-06,0.003879544616385144
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jenny,False,0.028674871089351073,0.022696568766339385
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Jenny III,False,0.06250080931757461,0.12851071461242103
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,John 4:35,False,1.7661089165080884e-42,0.0005786848850120679
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Keeping House,False,8.957589900932453e-07,0.0035363913071143832
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Kittens in Mittens,False,1.3384602715065194e-42,0.0005751315261013543
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Know the Way,False,3.4264582950566897e-40,0.0006862621474356483
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Korean Bird Paintings,False,1.1194045140574107e-12,0.002521542737621764
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,La Tracionera,False,4.348670251835152e-42,0.0006093858491812583
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Lakeside View Apartments Suite,False,0.01688738852552337,0.01395057580402181
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Last Day,True,0.46397123956865916,0.2075593758717506
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Last Gasp at Calama,False,4.2200151525150266e-11,0.002741407638347484
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Last Man on Earth,False,1.496914631508602e-31,0.000926239556747172
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Leaving Home,False,2.2116905713760416e-34,0.0008584581617350235
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Let Me Bathe in Demonic Light,False,0.16244423807786446,0.14370090513822512
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Let Me Go,False,8.78784292855353e-29,0.001050888192720326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Let the Dogs Come Out,False,1.5374871121084236e-42,0.0005759706245812892
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Letter from Belgium,False,7.627488370562432e-06,0.004310356464459849
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Letter from Belgium (Song),False,1.0190572968881877e-29,0.0009197439704110753
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Letter from a Motel,False,0.05417503993125296,0.02306496932615988
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Lie Down, Keep Still, Play Dead",False,3.6127520868567137e-07,0.00463784354630638
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Light of the World,False,1.6854039177997545e-07,0.0043839074921696005
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Linda Blair Was Born Innocent,False,0.010319290543797707,0.014598096792845391
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Lion's Teeth,False,0.05869124688214463,0.07705223936328964
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Liza Forever Minnelli,True,0.10543620233986303,0.10206288089371453
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Lizard Suit,False,3.368460249704917e-05,0.005713823155507588
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Loch Lomond,False,1.2983849005685996e-40,0.0006574936010112632
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Love Cuts the Strings,False,0.00021282974765540348,0.005303636038476053
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Love Hymn to Aphrodite,False,0.00019824814315718136,0.005470567922631141
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Love Love Love,False,0.21377201707816917,0.11549973874729014
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Lovecraft in Brooklyn,False,0.0007601309131304093,0.008090308305909186
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Luna,False,0.21031536809380952,0.0725538042913941
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Magpie,False,0.05829820625630108,0.07236765846731627
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Maize Stalk Drinking Blood,False,2.878756477294013e-13,0.0016890115315157767
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Make You Suffer,False,1.9977931045916462e-05,0.005684501188117622
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Malevolent Cityscape X,False,3.785737337324189e-42,0.0006056277553217755
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Malevolent Seascape Y,False,8.12981141385091e-33,0.0008387251169163026
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Malted Milk,False,1.1651973433094837e-42,0.0005711599920168709
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Marduk T-Shirt Men's Room Incident,False,4.0400166698565675e-23,0.0012380302717704369
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Mark On You,False,1.262745948232966e-08,0.0035756115912779062
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Masher,False,2.000400157873482e-10,0.0020825743229902424
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Matthew 11:14-19,False,4.149983268147677e-07,0.00447325038048507
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Matthew 25:21,False,8.286573985922047e-11,0.002462550555429012
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Maybe Sprout Wings,False,0.0456753271541168,0.04631839510881474
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Michael Myers Resplendent,False,0.0861875768222211,0.09149756457832164
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Milk Song,False,7.068535601910773e-13,0.002101687773832681
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Minnesota,False,2.3728427664180935e-05,0.004381623692960085
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Minor Joan Crawford Vehicle,False,1.0565530983243464e-31,0.0009419044740703387
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Mobile,False,8.506680462513216e-05,0.00612914282397796
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Mole,False,3.8882431059471753e-07,0.0034439566073846076
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Moon Over Goldsboro,False,0.048383559147395325,0.0284318229991335
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Mosquito Repellent,False,5.379928239601852e-31,0.0009516198258775402
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Moth and Worm,False,8.09049590376319e-19,0.0016572953901240486
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Mountain Goats Busking Song,False,6.131879218252939e-19,0.0015827441662285872
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Mountain Goats Shirt Song,False,4.962041642777561e-37,0.0007829654251398857
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Move (Chicago 196X),False,1.134465250947635e-22,0.0013577295986964672
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Murder at the 18th St. Garage,False,2.355753423766051e-05,0.005863700282588753
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,My Dinner Plate Has a Cat On It,False,1.87340285690619e-19,0.0015822991978606776
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,My Favorite Things,False,1.8822261751601476e-05,0.004086139736024454
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,My Little Panda,False,1.2112949781127475e-12,0.002443361446907627
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,My Mask,False,0.00018544991059430102,0.005323041954356807
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Narakaloka,False,7.861719108179735e-05,0.004698645639689274
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Need More Bandages,False,0.03342740454640531,0.011578884741094432
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Neon Orange Glimmer Song,False,8.105354477194507e-10,0.0021715720547883606
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Never Quite Free,False,1.265137561463493e-11,0.0023743405362287627
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Never Say Never,False,2.3276518450423015e-10,0.003110753847263111
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New Britain,False,0.0022442839250946898,0.0064719834394264455
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New Chevrolet in Flames,False,2.1754317857971704e-15,0.001981319674202186
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New London,False,9.680093863916714e-08,0.004234776931352386
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New Matha,False,9.839917517493911e-41,0.0006528336035242824
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New Monster Avenue,False,3.3411924034473725e-07,0.0033176001295014473
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New Star Song,False,6.079712652930138e-09,0.0023975266579679324
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New World Emerging Blues,False,2.9046295602297357e-37,0.0007602547427393239
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,New Zion,False,0.041459937294229116,0.025798543895405104
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Night Light,False,1.029914913251122e-05,0.00430115092312746
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Night of the Mules,False,2.3303625977779865e-06,0.003367120439065913
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Nikki Oh Nikki,False,1.5984993167064258e-40,0.0006635717759326981
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Nine Black Poppies,False,6.102982608301753e-05,0.004711644074085266
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Nine Black Poppies (Song),False,2.873794834497657e-19,0.0012157234579399407
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,No Children,True,0.822271156605951,0.42628808498997567
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,No More Tears,False,2.5663155716401383e-12,0.0023709161345542604
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"No, I Can't",True,0.05439577310296188,0.051433366859787846
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Noche del Guajolote,False,6.417504575724569e-22,0.001415471999326486
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Noctifer Birmingham,False,7.30925719298028e-26,0.0009146460276362211
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Oceanographer's Choice,False,0.05075170970901759,0.05184345516590618
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Old College Try,False,0.05075154787445378,0.05376925921188041
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Olympic Auditorium Niacin Blast,False,0.31051350754124435,0.1282519821409173
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Omega Blaster,False,6.297547211196103e-39,0.0007261342258803751
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,On a Wall,False,1.0143632035692184e-42,0.0005692503444956956
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,One Morning in Northern Italy,False,1.4345261996598093e-42,0.0005756113807126286
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,One Winter at Point Alpha Privative,False,1.134465250947635e-22,0.0013577295986964672
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Onions,False,0.008036941180011024,0.009962327059334053
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Only Existing Footage,False,2.632195862517051e-28,0.0010483244163324913
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Only One Way,False,1.11095955529617e-05,0.00547512441997228
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ontario,False,0.0012883308621273273,0.007201969036959441
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Orange Ball of Hate,False,2.143739037964377e-14,0.0015544812437057588
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Orange Ball of Love,False,3.270066108601233e-05,0.004273599797282989
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Orange Ball of Pain,False,5.146401563558732e-05,0.003962308163685903
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Orange Ball of Peace,False,9.884489892352052e-23,0.0010070928143283558
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Original Air-Blue Gown,False,3.3933999332741907e-12,0.0026275246990944945
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Oslo 1888,False,1.3557659485549913e-40,0.0006293183802931604
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Outer Scorpion Squadron,False,0.00011689526657551984,0.005491040785842553
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ox Baker Triumphant,False,0.055134001004163095,0.06496173405146304
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Paid in Cocaine,False,1.3569761538823434e-15,0.001921070910143011
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pale Green Things,True,0.1252651754393176,0.09196520868571449
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Palmcorder Yajna,False,0.004151400144543469,0.008626623328010584
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Palmcorder Yajna (Song),False,1.45616294739991e-24,0.001066920768031339
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Parisian Enclave,False,3.4767986253155234e-11,0.002761768319692412
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Passaic 1975,False,1.2580490641292078e-06,0.005020458320793522
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Passaic, 1975",False,0.00045546241391393704,0.008245595117334373
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Peacocks,False,6.783136764609206e-20,0.0012810418969343173
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pennsylvania Dutch Treat,False,5.651548532825883e-41,0.0006445217156839376
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Peru,False,0.03550371075420996,0.012508830040810815
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pez Dorado,False,4.154949844883704e-09,0.003498415849684326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Philippians 3:20-21,False,4.404022357000743e-30,0.0009925507800583944
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Picture of My Dress,False,0.002961490117586064,0.012452123445674
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Pigs That Ran Straightaway into the Water, Triumph Of",False,0.06696704706101628,0.08363278792980695
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pink and Blue,False,1.6342530590685742e-09,0.002961757998498331
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pinklon,False,1.9253884727481398e-34,0.0008570663134490883
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Please Come Home to Hamngatan,False,9.180967677822779e-41,0.0006504890838152247
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Poker Face,False,8.922433096899755e-30,0.0010109413790047072
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Poltergeist,False,1.9382401165545118e-09,0.0022951508223626304
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Possum By Night,True,0.13982141299591475,0.12300242235303699
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Prana Ferox,False,0.0001620608373191244,0.005013549023190816
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pretty In Pink,False,7.3447741422582236e-40,0.0007003609547269532
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Process of Elimination,False,1.035233727837698e-40,0.0005971727473760137
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Programmed Cell Death,False,1.2390503434729388e-05,0.004647562348705123
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Prominent Metaphysicians of South Pomona,False,1.0355834756816891e-16,0.0018646748305012658
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Proverbs 6:27,False,8.290388649970217e-16,0.0017164776573157599
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Prowl Great Cain,False,2.354819912113886e-06,0.0045066745171450364
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Psalms 40:2,False,0.0035975389911959907,0.009185514506574842
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pseudothyrum Song,False,0.029214811933360892,0.024410450758557807
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Gold,False,2.5771551794143576e-22,0.0009976944948967557
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Heat,False,1.246724402922549e-06,0.003121957168574996
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Honey,False,1.0367614184594448e-18,0.0016438076947898755
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Love,False,0.05439411310103653,0.05261977843477017
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Milk,False,0.04743109226197583,0.043324424390409316
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Money,False,2.9183439362787797e-34,0.0007388873210060509
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pure Sun,False,6.9369430467295765e-18,0.0012299411263363602
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Quetzalcoatl Comes Through,False,3.4748415315084866e-09,0.0023521320582263524
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Quetzalcoatl Eats Plums,False,1.5100387094392306e-07,0.002866683233104387
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Quetzalcoatl is Born,False,2.999393013356457e-13,0.0016505947600959612
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Quito,False,1.713371330198381e-22,0.001171856084954527
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Radical Evil Song,False,4.7266019603306116e-11,0.0029120142396605246
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Raid on Entebbe,False,0.04993032546302374,0.029798489089991567
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rain in Soho,True,0.10983544338652007,0.1271905826248003
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Raja Vocative,False,0.00031440228263299516,0.0055761093303217405
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rat Queen,False,4.995963729731183e-12,0.0025909413810388123
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Real Good Girlfriend,False,2.3531854536728633e-41,0.000616658615050958
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rescue Breathing,False,0.0005607301789224573,0.008929583872905855
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ribdate,False,1.0143632035692184e-42,0.0005692503444956956
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Riches and Wonders,False,0.007182780348665061,0.010649278693633836
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rivers of Babylon,False,1.0636369105457968e-36,0.0007925721829431011
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rock and Roll All Night,False,2.2538194452371296e-17,0.001797238368694156
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rockin' Rockin' Pet Store,False,7.636903477585126e-38,0.0006347948986036529
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rockin' Rockin' Twilight of the Gods,False,1.868302086930856e-28,0.0007951509361539831
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rocks in My Pockets,False,0.19645266163705766,0.038486516274537995
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Romans 10:9,False,0.006472319225829684,0.010646664353604509
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rotten Stinking Mouthpiece,False,0.0005632462324997637,0.007897487183074947
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Running Away with What Freud Said,True,0.06023071843340097,0.04608262554518765
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sacrifice,False,1.4689548284516447e-39,0.0007115818404482891
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Saigon Shrunken Panorama,False,5.512594454933476e-12,0.0018410663407969496
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Same as Cash,False,0.06250561905272435,0.11821770608471498
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,San Bernardino,False,3.906044955248207e-07,0.0037497904136760715
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sarcofago Live,False,2.285182958233248e-30,0.0009605688853711776
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Satanic Messiah (Song),False,7.729868386411039e-16,0.0019722261731484393
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sax Rohmer Number 1,False,0.22491886196237554,0.0779375332087853
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Scavenger Babies,False,1.3372113062868875e-10,0.0022668301242457062
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,See America Right,True,0.40945211624743105,0.1591447288773636
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,See America Right (Song),False,3.0870935824350495e-26,0.0010102549302472056
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Seed Song,False,0.00010101325485196506,0.004987998451237099
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Seeing Daylight,False,2.420313153210915e-17,0.0012903682149060021
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Send Me an Angel,False,8.819871629402522e-29,0.000844888304137461
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sept 19th Triple X Love! Love!,False,0.011913705212355224,0.011422463698601674
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sept. 15 1983,False,2.303682167123054e-23,0.0012394462605972523
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shadow Song,False,0.05322079107228625,0.022589110071194442
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shallow Grave,False,0.4759231567477006,0.12875087804245466
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shave My Eyebrows,False,0.00047180407379293003,0.00821984746602827
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shelved,False,1.6607259651812541e-06,0.004939308600646066
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shield My Eyes Against the Glare,False,8.78784292855353e-29,0.001050888192720326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shirtless in Hamburg,False,2.842561210239677e-06,0.004711306192757811
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Short Song About the 10 Freeway,False,1.0446209857107684e-12,0.0016761091041261197
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Short Song for Justin Bieber and His Paparazzi,False,7.151055645891171e-20,0.0015643036123562332
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Shot, Repeatedly, At Close Range, In the Chest, By Your Love",False,4.798992208286299e-12,0.002659627901332123
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Shower,False,1.815318967674333e-16,0.0013962320488106635
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sicilian Crest,False,0.06829477574670006,0.10780242581070082
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sign of the Crow 2,False,0.0025764394330061485,0.009984146275325281
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sinaloan Milk Snake Song,False,0.00020036176377265797,0.00508493340657292
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sixty Percent Wolf,False,0.008370876060137894,0.015947951299770242
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Skeleton's Tooth,False,3.0919473545645154e-15,0.002054528319364145
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Slip Away from Me,False,8.78784292855353e-29,0.001050888192720326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Slow West Vultures,False,0.0024040225268885025,0.009261853144333318
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Smothered/Register/Political Man,False,1.0143632035692184e-42,0.0005692503444956956
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Snake Dance Song,False,7.32268098139256e-17,0.0018480196949683073
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Snow Crush Killing Song,False,5.625455606010548e-08,0.0026210082002836176
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Snow Owl,False,4.2858135956760215e-12,0.002480076957423582
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,So Desperate,False,3.2786123053320897e-06,0.004237031944241062
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Soft Targets,False,0.05602982078949109,0.04248154596838169
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Solomon Revisited,False,9.310607354022403e-10,0.0020795073376271107
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Some Other Way,False,1.9662019069820594e-28,0.00104774013444499
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Some Swedish Trees,False,0.013598532728116487,0.014301597697917216
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Somebody Else's Parking Lot in Santa Cruz,False,3.9738485606586945e-40,0.0006680602016615831
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Somebody Else's Parking Lot in Sebastopol,False,1.8193843452234205e-38,0.0006956849118331687
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Something Inside Me Has Died,False,3.792690018788117e-33,0.0009012651083881965
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sometimes We Mosh,False,4.2339740275449075e-22,0.0014051811266420978
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Black Sabbath's Second North American Tour,False,0.001741047842537753,0.008949796981738888
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Cleomenes,False,4.057489964829087e-40,0.0006208718198841275
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Dana Plato,False,6.70774727982431e-23,0.0012509733577187522
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Dennis Brown,False,0.17777188218881393,0.09970305737610727
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Greg Valentine,False,6.36307796662523e-26,0.0011752951786362898
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Layne Staley,True,0.6671668679465723,0.29097615387705955
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Lonely Giants,False,0.00021543075427059177,0.006329294352421109
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Mark and Joel,False,1.1019771705867124e-22,0.0013111791766338115
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for My Stepfather,False,0.030642057696082022,0.025296607163120415
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Prince Edward III,False,1.229989689686739e-41,0.0006224771599612103
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Roger Maris,False,8.761409001012359e-06,0.003934087570261851
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Sasha Banks,False,1.7679765583771252e-14,0.0020627244125265335
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Ted Sallis,False,4.8724911513016e-13,0.002414159653407898
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Tura Satana,False,2.5282799699502698e-20,0.001307458680554599
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for an Old Friend,False,0.003000546175459472,0.007851185604137443
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for the Julian Calendar,False,0.0031719696355470357,0.00888244638107942
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song from the Shoreline,False,4.671990308271365e-42,0.0005937938680976156
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Source Decay,False,0.07189320472373034,0.029712893965018226
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Southwestern Territory,True,0.04897010648894551,0.0589325691041715
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Southwood Plantation Road,False,0.051491476393892184,0.05462903507987354
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Spent Gladiator 2,False,7.710881314052663e-06,0.005206068930448144
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Spilling Toward Alpha,False,0.00019824805496172695,0.005005092202992908
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stabbed to Death Outside San Juan,False,1.757174060175452e-05,0.005026328917252054
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stable Boy Song,False,2.31289478588546e-05,0.006453715278190036
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stack Em Up,False,2.982558090464257e-12,0.0025704920843201487
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Standard Bitter Love Song Number 1,False,1.3280278299175246e-05,0.0037612032701890893
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Standard Bitter Love Song Number 4,False,9.241669985821739e-36,0.0006600488866355275
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Standard Bitter Love Song Number 5,False,1.1651973433094837e-42,0.0005711599920168709
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Standard Bitter Love Song Number 6,False,1.3384602715065194e-42,0.0005751315261013543
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Standard Bitter Love Song Number 8,False,9.876093632523426e-23,0.0013545367375762856
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Star Dusting,False,3.2931960527097176e-10,0.002001924889529485
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stars Around Her,False,0.008972801770232705,0.011814676384423656
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stars Fell on Alabama,False,1.711734337613679e-07,0.0028666961448636694
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Steal Smoked Fish,False,0.11573164719224055,0.07783614956358915
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Steal Smoked Fish (Song),False,3.000617202794725e-19,0.001564648506911144
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stench of the Unburied,False,1.4574737215480813e-15,0.0019825125952217075
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Store,False,6.6399063844652125e-06,0.0040989234123331485
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Straight Six,False,2.0850533881037553e-21,0.001447492796757448
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Stuck in Time,False,8.78784292855353e-29,0.001050888192720326
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sudden Oak Death,False,5.437387313205795e-31,0.0009585176405469161
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Sun Song,False,1.1099108874767322e-16,0.0013668348437752545
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Supergenesis,False,4.896508544159763e-18,0.0015066224978540605
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"Sure Do Love You Baby, But I Can't Do 60 No More",False,2.153357208958389e-14,0.0016214949981972157
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Surrounded,False,8.734052663763796e-05,0.0059066291690627664
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tallahasee,False,1.5830770455718811e-12,0.00256167078671409
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tallahassee (Song),True,0.1693891462929023,0.11386443471718072
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tampa,False,2.6525165741634596e-40,0.000650138661952401
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Teenage World,False,1.0584935068862269e-22,0.0013561311180672333
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Terminal Grain,False,2.298476786503594e-40,0.000627712721484829
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Thank You Mario But Our Princess Is in Another Castle,False,1.365399629417613e-05,0.004767553647158182
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,That Hippolytine Feeling,False,1.4770635161554008e-12,0.0016424178621390522
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Alphonse Mambo,False,1.856677405999139e-05,0.0043325066220319475
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Anglo-Saxons,False,1.0131879081825259e-10,0.0020086584670730963
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Autopsy Garland,False,1.1025188911560532e-11,0.0027402233615479413
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Bad Doctor,False,5.214290666010212e-21,0.0010444696954521346
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Ballad of Bull Ramos,False,0.05439411310285506,0.07080989604998236
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Best Ever Death Metal Band in Denton,False,0.18390629314850918,0.08402994581556576
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Black Ice Cream Song,False,9.872923812053962e-40,0.0006253302008530589
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Car Song,False,3.576321854283146e-41,0.0005915951185663692
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Coroner's Gambit (Song),False,0.0070989742808419175,0.01017137232884504
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Coroner’s Gambit,False,7.013091857708994e-14,0.0022249084740167038
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Cow Song,False,9.925909897469957e-36,0.0006649193563857516
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Day the Aliens Came,False,1.3689727675165162e-07,0.00432296469582093
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Day the Aliens Came (Hawaiian Feeling),False,1.67106745576655e-05,0.0047445281336651645
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Destruction of the Kola Superdeep Borehole Tower,False,5.907188706046494e-11,0.002797301310581102
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Diaz Brothers,False,0.24565715611518632,0.1383424435111739
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Doll Song,False,9.993666228704746e-41,0.0005971278354996
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Garden Song,False,0.04735785790815391,0.047780484294271876
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Great Gold Sheep,False,5.998740260006916e-13,0.0024413516732691852
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Great and Terrible George Jones Car Accident of 1999,False,1.5272474618226064e-37,0.0007711296361051985
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Grey King and the Silver Flame Attunement,False,4.5287486481722373e-05,0.006377641536017484
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Hot Garden Stomp,False,3.7812815657743505e-10,0.0020197374125957217
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The House That Dripped Blood,False,0.05075247589436679,0.05151975500651022
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Jungle,False,7.3582631591882e-31,0.0009735108683987996
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Lady from Shanghai,False,0.0021236835901444194,0.0067846530204693075
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Lady from Shanghai 2,False,0.06604173137070074,0.08642700556150576
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Last Day of Jimi Hendrix's Life,False,1.3279812768807948e-05,0.004746165422834077
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Last Limit of Bhakti,False,0.0029938961211056826,0.009837519818527707
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Last Place I Saw You Alive,False,0.06248242824277719,0.11224025855691457
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Legend of Chavo Guerrero,False,3.737799863197917e-05,0.005009879825980744
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Mess Inside,False,0.0019582044237953715,0.007892404326067895
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Monkey Song,False,2.838944843161228e-06,0.003476873050393651
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Moon,False,1.021849125122633e-40,0.0006231228021591956
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Moon Song,False,5.1214173055878914e-42,0.0005758331545596106
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Mummy's Hand,False,3.5086932941380503e-37,0.0007801106826900801
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The New Hydra Collection,False,1.5970639153077317e-09,0.0032016144592362746
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The New Potatoes,False,2.2952419194556949e-41,0.0006297436713399053
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Only Thing I Know,False,1.1560748751832e-05,0.003919028191115215
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Pieman,False,8.214405856927449e-20,0.0010964089947100826
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Pig Song,False,6.111502977126466e-05,0.006127398070875567
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Plague,False,1.2589103734160033e-10,0.0021399797568623547
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Recognition Scene,True,0.02734026099522232,0.017026670887663867
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The River Song,False,2.033613345545612e-08,0.0024638327701503268
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Slow Parts on Death Metal Albums,False,1.1772918587015965e-05,0.005627633817934244
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Ultimate Jedi Who Wastes All the Other Jedi and Eats Their Bones,False,4.87563045332873e-13,0.002336194065659603
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Water Song,False,2.017856528388045e-05,0.004004312918842636
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Window Song,False,1.1638662950598812e-09,0.002213717458121126
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The World's Greatest,False,1.0990167334354359e-29,0.0009821606107881292
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Young Thousands,False,0.08677602436041136,0.024768967922078135
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Then the Letting Go,False,4.618374011019729e-41,0.0006118510287723639
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,There Will Be No Divorce,False,0.007949297496138999,0.012043839037634788
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Third Snow Song,False,0.0002483303898017516,0.005425514482172359
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,This Year,True,0.9350456717049013,0.5137748843688462
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Through This Fire,False,0.40497645012133504,0.196527223132587
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tianchi Lake,False,1.651841268038188e-12,0.0021709844031803072
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tidal Wave,False,1.656748735297969e-06,0.005354209329431507
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tollund Man,False,0.0543941131132947,0.054289875455334195
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tomb of the Assassin,False,4.278031993766139e-09,0.003562199072017266
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Torch Song,False,3.995346598078077e-08,0.002597190567494937
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Training Montage,False,0.047353077737142486,0.06347604335738533
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Transcendental Youth (Song),True,0.0673278078773934,0.09461417397147377
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Transjordanian Blues,False,0.00026423130462810933,0.005629212891257303
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Treetop Song,False,6.33230818214786e-12,0.0022173433261034724
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tribe of the Horned Heart,False,1.8151910099508322e-21,0.0013764796262189967
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Trying to Remember the Video with Lita Ford,False,3.2578959189121176e-23,0.0013223750918411566
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tug on the Line,False,7.650261611610138e-29,0.0010467513321582623
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tulsa Imperative,False,0.023683355225617053,0.019512216737377602
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Twelve Hands High,False,1.9662019069820594e-28,0.00104774013444499
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Twin Human Highway Flares,False,0.0008043522929341967,0.006570294777103905
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tyler Lambert's Grave,False,9.778774019969775e-27,0.001112650848325263
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,US Mill,False,2.3121445552163407e-07,0.0027666890853864238
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Ultra Violet,False,8.356442284680511e-39,0.0006986466734548846
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Un Rêve Plus Long Que la Nuit,False,0.00013079526758435982,0.004929167080217607
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Unicorn Tolerance,False,1.4140835011155864e-14,0.002126275064988127
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Unknown cover song,False,1.7693524571008333e-33,0.0008868510497859799
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Unmasked!,False,3.0598781807803477e-21,0.001459936642899535
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Until I Am Whole,False,0.06355030585217582,0.03219183139285825
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Until Olympius Returns,False,1.2224936962062651e-11,0.002723128434593382
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Untitled Song for the Singer from Viking,False,0.056144766745468554,0.020333898153373085
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Up the Wolves,False,0.4318359105500249,0.1988651296986287
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Used to Haunt,False,2.9993702363444646e-13,0.002118795590157475
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Venus,False,2.131180657711974e-27,0.0011051986480959612
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Waco,False,6.952161770424625e-09,0.0026028045922095898
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wage Wars Get Rich Die Handsome,False,1.307482322233538e-07,0.003989203161652102
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wait for You,False,0.008971682817036655,0.01643724196943941
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Warm Lonely Planet,False,5.137600521044928e-13,0.002395121453925321
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Water Song II,False,8.803982207957538e-20,0.0015707581588619895
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Water Tower,False,0.008959975553917239,0.013836409575381469
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Waving at You,False,8.051587380918442e-05,0.0048023635494053914
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Waylon Jennings Live!,False,0.034410183323089885,0.034963054909482524
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,We Do It Different on the West Coast,False,0.06248242918062924,0.10962417236723485
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,We Have Seen the Enemy,False,4.1517055240842004e-07,0.003245579630970721
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,We Shall All Be Healed (Song),False,2.1217343128485196e-13,0.002053632933418171
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,We Were Patriots,False,0.06877865426720799,0.07400887973182158
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wear Black,False,5.942920310605807e-06,0.0058479651047329394
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Weekend in Western Illinois,False,0.0001354408693429508,0.005116215302103
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Werewolf Gimmick,False,0.055995522152428506,0.07240712640754163
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Werewolves of London,False,7.260577606064864e-21,0.0014879385932993546
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,West Country Dream,False,6.515791853838643e-23,0.0010461294526551404
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,What Have You Done to the Magician?,False,5.143432495784382e-12,0.0026658137191996633
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,When Dinosaurs Roamed,False,9.510024269673812e-20,0.001562521574923283
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,When a Powerful Animal Comes,False,5.022479360786488e-11,0.0027794342805177717
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,White Cedar,False,0.08282145923561743,0.1082963704828261
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Whole Wide World,False,0.0011169048440813382,0.006427911621274421
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Whon,False,4.226212393297386e-31,0.0009623293763090286
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wild Palm City,False,7.627256815784012e-06,0.005549391115684448
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wild Sage,False,0.04809314003192389,0.05190921611899124
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wind Beneath My Wings,False,1.509739919220891e-18,0.0016866769059265643
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wishing the House Would Crash,False,6.090613939085657e-14,0.0015501777208210804
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wizard Buys a Hat,False,3.668064711606118e-08,0.003187613408448961
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wizard Level,False,3.5755278229455854e-20,0.001543348999400875
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Woke Up New,False,0.07919945097719912,0.02798044507244775
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wolf Count,False,4.940427484856491e-07,0.004439207346102324
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Wrong!,False,9.876093632523426e-23,0.0013545367375762856
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Xolo,False,3.2362014477845346e-18,0.0014808651829268063
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Yellow Coat,False,2.063580270164739e-34,0.0008577977706798727
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Yellow Precious Letter,False,3.4327511439662227e-31,0.0009571348064660487
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Yoga,False,3.7643099206316114e-05,0.003983459559481757
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You Take the High Road,False,1.0546162468795975e-40,0.0006561253394620294
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You Were Cool,True,0.4360291980623699,0.11841000156033296
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You or Your Memory,True,0.1690750199281524,0.10721669966562067
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You're in Maya,False,0.020611514587425023,0.01893629755449588
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You've Got to Have a Mouse in Your Life,False,9.26053174307914e-05,0.004881905781230415
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Young Caesar 2000,False,0.0158188552488153,0.0157489969348812
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Young and Endangered,False,8.74534776593819e-15,0.002128240619780867
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Younger,True,0.5460809496096273,0.2253716777653242
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Your Bandage,False,0.10762424200928075,0.1037114273209748
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Your Belgian Things,False,0.015212214770910094,0.01563747128060391
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Your Daddy Loves You,False,4.546194995133487e-13,0.002408966918968312

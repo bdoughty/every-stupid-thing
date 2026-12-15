@@ -610,6 +610,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-04-06_-_The_Eastern_-_Atlanta,_GA",2024-04-06,Alpha Omega,0.016945214317557158,4.077769826168514
 "2025-11-29_-_Metro_Music_Hall_-_Salt_Lake_City,_UT",2025-11-29,Cry for Judas,0.01694713959719195,4.077656214724369
 "2024-03-01_-_Noise_Pop_2024_-_Grace_Cathedral_-_San_Francisco,_CA",2024-03-01,Grendel's Mother,0.01699904413842544,4.074598163658171
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,The Recognition Scene,0.017026670887663867,4.072974288580856
 "2026-04-05_-_Blue_Note_Tokyo,_Early_Show_-_Tokyo,_Japan",2026-04-05,Shadow Song,0.017050414634810954,4.071580756791067
 "2023-04-23_-_Cat's_Cradle_-_Carrboro,_NC",2023-04-23,Thank You Mario But Our Princess Is in Another Castle,0.017064490984870364,4.070755525086476
 "2023-12-01_-_Hangar_1819_-_Greensboro,_NC",2023-12-01,Maybe Sprout Wings,0.017092943032600023,4.06908958880476
@@ -964,8 +965,8 @@ show_id,date,song_key,p_model,surprisal
 "2024-04-09_-_Kalamazoo_State_Theatre_-_Kalamazoo,_MI",2024-04-09,Stars Around Her,0.04224111804274959,3.1643611711193294
 "2023-09-19_-_Brooklyn_Made_-_New_York,_NY",2023-09-19,Fault Lines,0.04228518886614086,3.163318399253472
 "2026-10-05_-_Kuudes_Linja_-_Helsinki,_Finland",2026-10-05,Shadow Song,0.042335927676925365,3.1621191993625266
-"2026-05-15_-_The_Fillmore_Silver_Spring_-_Silver_Spring,_MD",2026-05-15,Your Bandage,0.04270260334850915,3.153495392256892
 "2026-05-15_-_The_Fillmore_Silver_Spring_-_Silver_Spring,_MD",2026-05-15,Fishing Boat,0.04270260334850915,3.153495392256892
+"2026-05-15_-_The_Fillmore_Silver_Spring_-_Silver_Spring,_MD",2026-05-15,Your Bandage,0.04270260334850915,3.153495392256892
 "2026-10-22_-_Hackney_Church_-_London,_England",2026-10-22,Love Love Love,0.04307911460053275,3.144716979353326
 "2025-12-09_-_Revolution_Hall_-_Portland,_OR",2025-12-09,You or Your Memory,0.04324946729726662,3.1407703625063066
 "2024-04-06_-_The_Eastern_-_Atlanta,_GA",2024-04-06,Dark in Here (song),0.043674406853870404,3.130993003961613
@@ -994,6 +995,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-12-01_-_The_Walker_Theatre_-_Chattanooga,_TN",2024-12-01,Heel Turn 2,0.045875580061493317,3.0818223282951176
 "2023-07-11_-_Ryman_Auditorium_-_Nashville,_TN",2023-07-11,Training Montage,0.04595069554769798,3.080186293239554
 "2026-11-21_-_The_Fillmore_-_Night_Six:_Closers_-_San_Francisco,_CA",2026-11-21,Let Me Bathe in Demonic Light,0.04597819478607839,3.079588021268669
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Running Away with What Freud Said,0.04608262554518765,3.077319286240522
 "2026-04-17_-_Forum_Theatre_-_Melbourne,_AU",2026-04-17,The Mess Inside,0.04617009521554944,3.0754229801835935
 "2023-12-12_-_Georgia_Theatre_-_Athens,_GA",2023-12-12,Alpha Omega,0.04617471542207402,3.0753229159461655
 "2025-10-01_-_The_Loud_-_Huntington,_WV",2025-10-01,Song for Dennis Brown,0.04636431297320186,3.071225232628973
@@ -1034,6 +1036,7 @@ show_id,date,song_key,p_model,surprisal
 "2023-10-09_-_Martin_Woldson_Theater_at_The_Fox_-_Spokane,_WA",2023-10-09,The Best Ever Death Metal Band in Denton,0.05088162285744449,2.9782534646758227
 "2023-04-15_-_Majestic_Theatre_-_Detroit,_MI",2023-04-15,Love Cuts the Strings,0.05093499982742456,2.977204972328258
 "2023-07-08_-_Summerfest_-_Milwaukee,_WI",2023-07-08,Jenny,0.05113052587999111,2.973373584787809
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,"No, I Can't",0.051433366859787846,2.9674681564384175
 "2026-04-11_-_Meow_Nui_-_Wellington,_NZ",2026-04-11,Song for Black Sabbath's Second North American Tour,0.05144603410700858,2.967221902141334
 "2024-04-10_-_Turner_Hall_Ballroom_-_Milwaukee,_WI",2024-04-10,See America Right,0.05210973096985248,2.9544035728098526
 "2024-01-27_-_The_Liberty_-_Roswell,_NM",2024-01-27,See America Right,0.0523675135886483,2.9494688495980963
@@ -1084,6 +1087,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-07-26_-_Agora_Theatre_-_Cleveland,_OH",2024-07-26,Palmcorder Yajna,0.058572883850565985,2.837483422418584
 "2023-02-17_-_Musica_-_Akron,_OH",2023-02-17,Love Cuts the Strings,0.0588100437855723,2.8334426259845795
 "2023-10-02_-_Belly_Up_Tavern_-_Solana_Beach,_CA",2023-10-02,You Were Cool,0.05891280219635716,2.8316968571658614
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Southwestern Territory,0.0589325691041715,2.8313613852201827
 "2023-10-13_-_Fox_Theater_-_Boulder,_CO",2023-10-13,Deuteronomy 2:10,0.05928935482289468,2.825325503040828
 "2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Let Me Bathe in Demonic Light,0.0595048508150549,2.821697443450198
 "2024-10-09_-_United_Theatre_-_Westerly,_RI",2024-10-09,You Were Cool,0.05957333578545291,2.8205471911679942
@@ -1271,6 +1275,7 @@ show_id,date,song_key,p_model,surprisal
 "2026-04-21_-_Blue_Note_Hawaii,_Late_Show_-_Honolulu,_HI",2026-04-21,The Young Thousands,0.09153907879787601,2.3909893071907597
 "2024-08-02_-_Phantom_Power_-_Millersville,_PA",2024-08-02,Palmcorder Yajna,0.0917066950234861,2.3891598923140918
 "2023-02-18_-_Manchester_Music_Hall_-_Lexington,_KY",2023-02-18,You Were Cool,0.09175255330752319,2.3886599634698453
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Pale Green Things,0.09196520868571449,2.3863449399156895
 "2023-07-14_-_Liberty_Hall_-_Lawrence,_KS",2023-07-14,Getting Into Knives (song),0.09197076375638095,2.38628453769426
 "2025-08-12_-_Criterion_Theatre_-_Bar_Harbor,_ME",2025-08-12,Lion's Teeth,0.09225913285359982,2.383153999838755
 "2026-11-19_-_The_Fillmore_-_Night_Four:_The_Sunset_Tree_-_San_Francisco,_CA",2026-11-19,Love Love Love,0.09232927887047207,2.382393973577153
@@ -1288,6 +1293,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-04-16_Gothic_Theatre_-_Englewood,_CO",2024-04-16,There Will Be No Divorce,0.09405449400279219,2.3638809412528876
 "2023-10-07_-_Ace_Of_Spades_-_Sacramento,_CA",2023-10-07,Wear Black,0.09447255341845653,2.359445926684643
 "2026-11-16_-_The_Fillmore_-_Night_Two:_Alpha_-_San_Francisco,_CA",2026-11-16,Heretic Pride (Song),0.09454771062760173,2.358650697522466
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Transcendental Youth (Song),0.09461417397147377,2.3579479835825206
 "2024-10-20_-_McCarter_Theatre_Center_-_Princeton,_NJ",2024-10-20,Song for My Stepfather,0.09462510180517963,2.357832491344737
 "2023-08-05_-_Citizens_House_of_Blues_-_Boston,_MA",2023-08-05,Liza Forever Minnelli,0.09523241622462557,2.351434888582827
 "2023-04-14_-_Badger_State_-_Green_Bay,_WI",2023-04-14,Palmcorder Yajna,0.09549601740550578,2.3486707349251774
@@ -1323,6 +1329,7 @@ show_id,date,song_key,p_model,surprisal
 "2025-11-22_-_The_Pinhook_-_Durham,_NC",2025-11-22,Up the Wolves,0.10186670807960058,2.284090103817382
 "2026-08-19_-_Higher_Ground_-_South_Burlington,_VT",2026-08-19,Untitled Song for the Singer from Viking,0.10190669134465274,2.283697675112966
 "2024-01-27_-_The_Liberty_-_Roswell,_NM",2024-01-27,Waylon Jennings Live!,0.10194649493420176,2.2833071627959263
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Liza Forever Minnelli,0.10206288089371453,2.282166176293057
 "2026-04-13_-_Metro_Theatre_-_Sydney,_AU",2026-04-13,Amy AKA Spent Gladiator 1,0.10215429178608401,2.2812709440530354
 "2024-07-24_-_Merge_35_-_Cat's_Cradle_-_Carrboro,_NC",2024-07-24,Hast Thou Considered the Tetrapod,0.10226686063836006,2.280169601434433
 "2026-04-10_-_Powerstation_-_Auckland,_NZ",2026-04-10,Cotton,0.10276292313380089,2.275330660922766
@@ -1335,6 +1342,7 @@ show_id,date,song_key,p_model,surprisal
 "2023-07-07_-_Pablo_Center_at_the_Confluence_-_Eau_Claire,_WI",2023-07-07,Wear Black,0.10412332062770568,2.2621793070505904
 "2023-07-02_-_SPACE_-_Evanston,_IL",2023-07-02,The Slow Parts on Death Metal Albums,0.10440253631932338,2.2595013095823067
 "2026-04-16_-_The_Governor_Hindmarsh_Hotel_-_Adelaide,_AU",2026-04-16,Have to Explode,0.10474198637520986,2.2562552254909782
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Hair Match,0.10489160322609971,2.254827812292757
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,Dutch Orchestra Blues,0.10495565973307155,2.2542173062698705
 "2024-12-09_-_Paper_Tiger_-_San_Antonio,_TX",2024-12-09,Steal Smoked Fish,0.10509991376275954,2.2528438216251674
 "2024-01-30_-_24_Oxford_-_Las_Vegas,_NV",2024-01-30,Fresh Tattoo,0.10544007851060655,2.2496124636283827
@@ -1348,6 +1356,7 @@ show_id,date,song_key,p_model,surprisal
 "2023-10-10_-_The_Knitting_Factory_-_Boise,_ID",2023-10-10,Steal Smoked Fish,0.10648380554367771,2.2397623660177906
 "2023-06-30_-_The_Salt_Shed_-_Chicago,_IL",2023-06-30,Birth of Serpents,0.1065120128251928,2.2394975037130185
 "2024-10-15_-_Bluebird_Nightclub_-_Bloomington,_IN",2024-10-15,Up the Wolves,0.10664279906792065,2.23827035563244
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You or Your Memory,0.10721669966562067,2.2329032620150726
 "2023-10-06_-_August_Hall_-_San_Francisco,_CA",2023-10-06,First Blood,0.1072328887208547,2.2327522796290804
 "2026-05-29_-_Neighborhood_Theatre_-_Charlotte,_NC",2026-05-29,Genesis 3:23,0.10734248449604528,2.2317307664602795
 "2025-12-10_-_The_Fillmore_-_San_Francisco,_CA",2025-12-10,Romans 10:9,0.10745910884696927,2.2306448865972057
@@ -1388,6 +1397,7 @@ show_id,date,song_key,p_model,surprisal
 "2023-07-11_-_Ryman_Auditorium_-_Nashville,_TN",2023-07-11,Southwood Plantation Road,0.11299556022327883,2.1804067511011502
 "2024-10-08_-_The_Birchmere_-_Alexandria,_VA",2024-10-08,Heretic Pride (Song),0.11340983713821652,2.176747144200224
 "2026-04-10_-_Powerstation_-_Auckland,_NZ",2026-04-10,We Were Patriots,0.11371779578836648,2.1740353751838235
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Tallahassee (Song),0.11386443471718072,2.172746707357854
 "2023-02-10_-_The_Birchmere_-_Alexandria,_VA",2023-02-10,Broom People,0.11402926165291653,2.1713001823586815
 "2024-07-31_-_The_Rooftop_at_Pier_17_-_New_York,_NY",2024-07-31,Same as Cash,0.11425194758540913,2.169349202653693
 "2026-11-19_-_The_Fillmore_-_Night_Four:_The_Sunset_Tree_-_San_Francisco,_CA",2026-11-19,Song for Dennis Brown,0.11432497516675838,2.168710226654238
@@ -1408,6 +1418,7 @@ show_id,date,song_key,p_model,surprisal
 "2025-09-17_-_Variety_Playhouse_-_Atlanta,_GA",2025-09-17,In Memory of Satan,0.11791947935451227,2.137753265794139
 "2025-09-22_-_Mercury_Ballroom_-_Louisville,_KY",2025-09-22,Lakeside View Apartments Suite,0.11803773761683323,2.1367508953327436
 "2023-02-08_-_The_Ramkat_-_Winston-Salem,_NC",2023-02-08,Lakeside View Apartments Suite,0.11830852816702726,2.1344594212721226
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,You Were Cool,0.11841000156033296,2.1336020874618966
 "2026-11-21_-_The_Fillmore_-_Night_Six:_Closers_-_San_Francisco,_CA",2026-11-21,Last Day,0.11844032717131021,2.1333460134145827
 "2025-08-08_-_Infinity_Hall_-_Hartford,_CT",2025-08-08,In Memory of Satan,0.11849061210723727,2.132921544268973
 "2023-09-19_-_Brooklyn_Made_-_New_York,_NY",2023-09-19,Dance Music,0.11858585641857962,2.1321180540106717
@@ -1435,6 +1446,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-07-25_-_The_Vogue_-_Indianapolis,_IN",2024-07-25,Cry for Judas,0.1226957147012123,2.0980478528856583
 "2025-09-19_-_The_Windjammer_-_Isle_of_Palms,_SC",2025-09-19,Up the Wolves,0.12292907517973123,2.096147714476625
 "2024-01-26_-_Lowbrow_Palace_-_El_Paso,_TX",2024-01-26,Southwestern Territory,0.12293203502422852,2.0961236371063166
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Possum By Night,0.12300242235303699,2.0955512298765124
 "2025-09-18_-_Ponte_Vedra_Concert_Hall_-_Ponte_Vedra_Beach,_FL",2025-09-18,You or Your Memory,0.12334706285775786,2.092753247739333
 "2026-04-19_-_Freo.Social_-_Fremantle,_AU",2026-04-19,Song for My Stepfather,0.12346361470701017,2.0918087840794453
 "2025-10-03_-_Ardmore_Music_Hall_-_Ardmore,_PA",2025-10-03,Water Tower,0.12361833710339377,2.0905563865208747
@@ -1454,6 +1466,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-07-31_-_The_Rooftop_at_Pier_17_-_New_York,_NY",2024-07-31,Against Pollution,0.12615071561031074,2.070277931217456
 "2026-05-03_-_Sing_Us_Home_Festival_-_Philadelphia,_PA",2026-05-03,Before I Got There,0.12626235245646147,2.069393374373511
 "2024-05-26_-_Vicar_Street_-_Dublin,_Ireland",2024-05-26,First Blood,0.1263580900188487,2.068635418556218
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Rain in Soho,0.1271905826248003,2.062068666785464
 "2025-08-06_-_The_Broadberry_-_Richmond,_VA",2025-08-06,Lion's Teeth,0.1272940967531697,2.0612551472106797
 "2026-05-30_-_40_Watt_Club_-_Athens,_GA",2026-05-30,Genesis 3:23,0.12790382320111718,2.05647667873216
 "2026-04-13_-_Metro_Theatre_-_Sydney,_AU",2026-04-13,Getting Into Knives (song),0.1280759477432968,2.055131849275628
@@ -1498,6 +1511,7 @@ show_id,date,song_key,p_model,surprisal
 "2023-04-12_-_The_District_-_Sioux_Falls,_SD",2023-04-12,Spent Gladiator 2,0.13602052044751048,1.9949495189847195
 "2024-04-16_Gothic_Theatre_-_Englewood,_CO",2024-04-16,Heel Turn 2,0.1360831214147937,1.994489393071231
 "2024-01-30_-_24_Oxford_-_Las_Vegas,_NV",2024-01-30,Dance Music,0.13613345472175992,1.9941195896723773
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,First Blood,0.1361483849289933,1.9940099223712637
 "2026-04-17_-_Forum_Theatre_-_Melbourne,_AU",2026-04-17,Waylon Jennings Live!,0.13619548114466368,1.9936640639032996
 "2026-05-23_-_The_Vogue_-_Indianapolis,_IN",2026-05-23,Source Decay,0.1362223532237972,1.9934667781471525
 "2026-04-19_-_Freo.Social_-_Fremantle,_AU",2026-04-19,Your Belgian Things,0.1364414227503774,1.9918598938227836
@@ -1635,6 +1649,7 @@ show_id,date,song_key,p_model,surprisal
 "2026-09-18_-_The_City_Center_-_Champaign,_IL",2026-09-18,Amy AKA Spent Gladiator 1,0.15846884583342405,1.842197261240514
 "2026-04-11_-_Meow_Nui_-_Wellington,_NZ",2026-04-11,Tallahassee (Song),0.1585578941005477,1.8416354898928726
 "2026-06-26_-_FitzGerald's_-_Berwyn,_IL",2026-06-26,Peru,0.15868169255786102,1.8408550169077604
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,See America Right,0.1591447288773636,1.8379412462714988
 "2023-07-13_-_The_Vanguard_-_Tulsa,_OK",2023-07-13,An Antidote for Strychnine,0.15963194816386445,1.8348844375337479
 "2023-02-15_-_Mickey's_Black_Box_-_Lititz,_PA",2023-02-15,Jenny,0.15966932037083365,1.8346503501008269
 "2024-07-29_-_District_Music_Hall_-_Norwalk,_CT",2024-07-29,Linda Blair Was Born Innocent,0.15975526642518384,1.834112219600064
@@ -1742,6 +1757,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-08-10_-_The_Senate_-_Columbia,_SC",2024-08-10,Waylon Jennings Live!,0.17906749482704115,1.7199924781400728
 "2023-04-18_-_Empire_Live_-_Albany,_NY",2023-04-18,Jenny,0.17917755569029223,1.7193780335493947
 "2026-05-03_-_Sing_Us_Home_Festival_-_Philadelphia,_PA",2026-05-03,Younger,0.17954143227729477,1.7173492772024317
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Crying on Eddie Nash's Grave,0.17982213830216393,1.7157870371483976
 "2023-08-04_-_The_Rooftop_at_Pier_17_-_New_York,_NY",2023-08-04,Cry for Judas,0.17984148141556489,1.7156794749021256
 "2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Water Tower,0.17987450509576555,1.715495865157039
 "2026-11-19_-_The_Fillmore_-_Night_Four:_The_Sunset_Tree_-_San_Francisco,_CA",2026-11-19,Up the Wolves,0.17996406564195355,1.7149980833441905
@@ -1870,6 +1886,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-10-16_-_Barrymore_Theatre_-_Madison,_WI",2024-10-16,Possum By Night,0.20712883248352953,1.5744143001668607
 "2024-04-17_-_Gothic_Theatre_-_Denver,_CO",2024-04-17,Night Light,0.20720935719060507,1.5740256094301817
 "2023-02-11_-_The_Loud_-_Huntington,_WV",2023-02-11,Wear Black,0.20754420989564404,1.5724109022673431
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Last Day,0.2075593758717506,1.5723378314646166
 "2023-12-08_-_Homer_Center_for_the_Arts_-_Homer,_NY",2023-12-08,Dance Music,0.20756849168556482,1.572293913363578
 "2024-08-10_-_The_Senate_-_Columbia,_SC",2024-08-10,Dark in Here (song),0.20788577616428172,1.5707665031769218
 "2023-07-13_-_The_Vanguard_-_Tulsa,_OK",2023-07-13,First Blood,0.2079047146988848,1.5706754066509918
@@ -1944,6 +1961,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-08-03_-_Union_Transfer_-_Philadelphia,_PA",2024-08-03,Incandescent Ruins,0.2248112341484781,1.49249418824116
 "2024-04-13_-_The_City_Center_-_Champaign,_IL",2024-04-13,Only One Way,0.2250622171407424,1.491378394376977
 "2024-10-09_-_United_Theatre_-_Westerly,_RI",2024-10-09,Luna,0.22528040581995287,1.4904094046115923
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Younger,0.2253716777653242,1.4900043384865533
 "2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Jeff Davis County Blues,0.2254348532084309,1.4897240610762692
 "2023-04-18_-_Empire_Live_-_Albany,_NY",2023-04-18,Abandoned Flesh,0.22552113150356093,1.4893414148797104
 "2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Up the Wolves,0.22565351224836114,1.4887545878031783
@@ -2149,6 +2167,7 @@ show_id,date,song_key,p_model,surprisal
 "2026-09-18_-_The_City_Center_-_Champaign,_IL",2026-09-18,Cry for Judas,0.2772761873472011,1.2827412032997931
 "2023-07-01_-_The_Salt_Shed_-_Chicago,_IL",2023-07-01,Lizard Suit,0.27731594940352294,1.2825978112328844
 "2026-09-18_-_The_City_Center_-_Champaign,_IL",2026-09-18,Younger,0.27807212788765867,1.279874746110261
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Days (song),0.2781017986333339,1.2797680501855206
 "2025-09-17_-_Variety_Playhouse_-_Atlanta,_GA",2025-09-17,Sax Rohmer Number 1,0.27810287710584514,1.2797641722155635
 "2026-10-16_-_Albert_Hall_-_Manchester,_England",2026-10-16,See America Right,0.27815183524317566,1.279588144448535
 "2024-08-02_-_Phantom_Power_-_Millersville,_PA",2024-08-02,The Legend of Chavo Guerrero,0.2785355215433713,1.2782096818113884
@@ -2211,6 +2230,7 @@ show_id,date,song_key,p_model,surprisal
 "2024-10-20_-_McCarter_Theatre_Center_-_Princeton,_NJ",2024-10-20,You or Your Memory,0.29057522729082624,1.2358927782421363
 "2024-08-03_-_Union_Transfer_-_Philadelphia,_PA",2024-08-03,Bell Swamp Connection,0.29066911349140634,1.2355697258016762
 "2023-02-18_-_Manchester_Music_Hall_-_Lexington,_KY",2023-02-18,Heretic Pride (Song),0.2907208941605329,1.2353915986629846
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Song for Layne Staley,0.29097615387705955,1.2345139606080133
 "2023-04-20_-_Union_Transfer_-_Philadelphia,_PA",2023-04-20,In the Craters on the Moon,0.29130932500199,1.2333696038504633
 "2023-04-02_-_Soul_Kitchen_-_Mobile,_AL",2023-04-02,"Pigs That Ran Straightaway into the Water, Triumph Of",0.29181974264837446,1.2316189870314604
 "2026-04-06_-_Blue_Note_Tokyo,_Early_Show_-_Tokyo,_Japan",2026-04-06,The Young Thousands,0.29182101252290454,1.2316146354692408
@@ -2344,9 +2364,9 @@ show_id,date,song_key,p_model,surprisal
 "2024-04-05_-_Haw_River_Ballroom_-_Saxapahaw,_NC",2024-04-05,Up the Wolves,0.32861939088959774,1.112855064500436
 "2024-10-12_-_Mr._Smalls_Theatre_-_Pittsburgh,_PA",2024-10-12,You or Your Memory,0.32954552890616384,1.1100407588454677
 "2026-10-05_-_Kuudes_Linja_-_Helsinki,_Finland",2026-10-05,You Were Cool,0.3298381237417597,1.1091532789887095
+"2026-08-14_-_Taft_Theatre_-_Cincinnati,_OH",2026-08-14,Through This Fire,0.3303698284585753,1.107542559729728
 "2026-08-14_-_Taft_Theatre_-_Cincinnati,_OH",2026-08-14,Days (song),0.3303698284585753,1.107542559729728
 "2026-08-14_-_Taft_Theatre_-_Cincinnati,_OH",2026-08-14,Candlebox,0.3303698284585753,1.107542559729728
-"2026-08-14_-_Taft_Theatre_-_Cincinnati,_OH",2026-08-14,Through This Fire,0.3303698284585753,1.107542559729728
 "2024-03-03_-_Aladdin_Theater_-_Portland,_OR",2024-03-03,In the Hidden Places,0.3306786765507836,1.1066081408108737
 "2023-08-08_-_Woodland_Park_Zoo_-_Seattle,_WA",2023-08-08,The Slow Parts on Death Metal Albums,0.33087547738532036,1.1060131756393266
 "2026-10-23_-_Bristol_Beacon_-_Bristol,_England",2026-10-23,Armies of the Lord,0.33102018713335907,1.1055759171464807
@@ -2528,6 +2548,7 @@ show_id,date,song_key,p_model,surprisal
 "2025-11-11_-_Sony_Hall_-_WFUV_Radio_Fundraiser_-_New_York,_NY",2025-11-11,Bones Don't Rust,0.3876938667087452,0.9475392541137877
 "2023-04-04_-_Chelsea's_Live_-_Baton_Rouge,_LA",2023-04-04,Psalms 40:2,0.3878243214136222,0.9472028217564156
 "2025-10-01_-_The_Loud_-_Huntington,_WV",2025-10-01,You or Your Memory,0.388014672596541,0.9467121241034029
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,Charlie Sheen Reaches Out to the Feds,0.3880665249372405,0.9465784980319522
 "2026-10-12_-_Pop_Seasons_at_Christianskirche_-_Hamburg,_Germany",2026-10-12,Done Bleeding,0.3880736813478471,0.9465600570066094
 "2026-11-19_-_The_Fillmore_-_Night_Four:_The_Sunset_Tree_-_San_Francisco,_CA",2026-11-19,Song for Layne Staley,0.3885744786379162,0.9452704193424002
 "2024-10-13_-_Taft_Theatre_-_Cincinnati,_OH",2024-10-13,Let Me Bathe in Demonic Light,0.38915544553945947,0.9437764122544761
@@ -2649,6 +2670,7 @@ show_id,date,song_key,p_model,surprisal
 "2025-09-20_-_Pisgah_Brewing_Company_-_Black_Mountain,_NC",2025-09-20,You or Your Memory,0.4257997604009283,0.8537860892262317
 "2023-07-14_-_Liberty_Hall_-_Lawrence,_KS",2023-07-14,Broom People,0.42588877421062965,0.8535770602058609
 "2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Guys on Every Corner,0.42607496361176483,0.853139977274197
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,No Children,0.42628808498997567,0.8526399054257007
 "2025-09-27_-_The_Salt_Shed_-_Chicago,_IL",2025-09-27,The Young Thousands,0.426306352368271,0.8525970541531666
 "2024-05-22_-_Roundhouse_-_London,_England",2024-05-22,Lovecraft in Brooklyn,0.42647657703717784,0.8521978325803653
 "2023-12-10_-_Thunderbird_Music_Hall_-_Pittsburgh,_PA",2023-12-10,Waylon Jennings Live!,0.42662151363391176,0.8518580437572197
@@ -2903,8 +2925,8 @@ show_id,date,song_key,p_model,surprisal
 "2026-08-07_-_Music_Millennium_-_Portland,_OR",2026-08-07,Charlie Sheen Reaches Out to the Feds,0.4893219851780046,0.7147345497978266
 "2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Done Bleeding,0.4893341653578755,0.7147096581545975
 "2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Through This Fire,0.48947509660595057,0.7144216934723546
-"2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Candlebox,0.48947509660595057,0.7144216934723546
 "2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Days (song),0.48947509660595057,0.7144216934723546
+"2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Candlebox,0.48947509660595057,0.7144216934723546
 "2023-02-17_-_Musica_-_Akron,_OH",2023-02-17,Hair Match,0.4896670685258006,0.7140295707977397
 "2024-10-07_-_The_Birchmere_-_Alexandria,_VA",2024-10-07,No Children,0.48976048946992695,0.71383880437781
 "2026-09-18_-_The_City_Center_-_Champaign,_IL",2026-09-18,Charlie Sheen Reaches Out to the Feds,0.49002152651728353,0.7133059571745066
@@ -3012,6 +3034,7 @@ show_id,date,song_key,p_model,surprisal
 "2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Harlem Roulette,0.5136931430191385,0.666129189818485
 "2024-04-08_-_Victory_Theatre_-_Evansville,_IN",2024-04-08,Bell Swamp Connection,0.5137383156535508,0.6660412566837536
 "2024-12-02_-_Radio_Room_-_Greenville,_SC",2024-12-02,Let Me Bathe in Demonic Light,0.5137447626760879,0.6660287075281067
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,This Year,0.5137748843688462,0.6659700776170319
 "2026-11-19_-_The_Fillmore_-_Night_Four:_The_Sunset_Tree_-_San_Francisco,_CA",2026-11-19,This Year,0.5141385427656954,0.6652625113912749
 "2024-01-20_-_Chelsea's_Live_-_Baton_Rouge,_LA",2024-01-20,Woke Up New,0.5143479670071291,0.6648552639605342
 "2023-02-15_-_Mickey's_Black_Box_-_Lititz,_PA",2023-02-15,Hair Match,0.5145222675931405,0.6645164445801748
@@ -3301,8 +3324,8 @@ show_id,date,song_key,p_model,surprisal
 "2024-01-23_-_The_Blue_Note_-_Columbia,_MO",2024-01-23,Jenny,0.5794199881822877,0.5457276961710176
 "2023-02-17_-_Musica_-_Akron,_OH",2023-02-17,Going to Bogotá,0.5796803215805292,0.5452784970802638
 "2025-12-06_-_Treefort_Music_Hall_-_Boise,_ID",2025-12-06,Broom People,0.5799707880307386,0.5447775421742983
-"2026-08-16_-_Mr._Smalls_Theatre_-_Pittsburgh,_PA",2026-08-16,Days (song),0.5803787897455877,0.5440743028411217
 "2026-08-16_-_Mr._Smalls_Theatre_-_Pittsburgh,_PA",2026-08-16,Candlebox,0.5803787897455877,0.5440743028411217
+"2026-08-16_-_Mr._Smalls_Theatre_-_Pittsburgh,_PA",2026-08-16,Days (song),0.5803787897455877,0.5440743028411217
 "2026-08-16_-_Mr._Smalls_Theatre_-_Pittsburgh,_PA",2026-08-16,Through This Fire,0.5803787897455877,0.5440743028411217
 "2025-08-09_-_Thompson's_Point_-_Portland,_ME",2025-08-09,Bones Don't Rust,0.5808196055095511,0.5433150599986575
 "2026-04-16_-_The_Governor_Hindmarsh_Hotel_-_Adelaide,_AU",2026-04-16,Sax Rohmer Number 1,0.5813181618895886,0.5424570611888638
@@ -3400,8 +3423,8 @@ show_id,date,song_key,p_model,surprisal
 "2026-10-12_-_Pop_Seasons_at_Christianskirche_-_Hamburg,_Germany",2026-10-12,Rocks in My Pockets,0.6036472320135207,0.5047653046304375
 "2023-02-15_-_Mickey's_Black_Box_-_Lititz,_PA",2023-02-15,Transcendental Youth (Song),0.6037860403412959,0.5045353816499053
 "2024-01-26_-_Lowbrow_Palace_-_El_Paso,_TX",2024-01-26,Up the Wolves,0.6038752293840525,0.5043876762541051
-"2026-05-17_-_College_Street_Music_Hall_-_New_Haven,_CT",2026-05-17,Fishing Boat,0.6039486659972895,0.5042660747298956
 "2026-05-17_-_College_Street_Music_Hall_-_New_Haven,_CT",2026-05-17,Your Bandage,0.6039486659972895,0.5042660747298956
+"2026-05-17_-_College_Street_Music_Hall_-_New_Haven,_CT",2026-05-17,Fishing Boat,0.6039486659972895,0.5042660747298956
 "2024-08-10_-_The_Senate_-_Columbia,_SC",2024-08-10,Water Tower,0.603949683577453,0.5042643898527469
 "2024-05-22_-_Roundhouse_-_London,_England",2024-05-22,Abandoned Flesh,0.6040680718941964,0.5040683855861107
 "2025-08-04_-_The_Rooftop_at_Pier_17_-_New_York,_NY",2025-08-04,Sax Rohmer Number 1,0.6047558762025029,0.5029304127926133
@@ -3480,8 +3503,8 @@ show_id,date,song_key,p_model,surprisal
 "2024-01-24_-_Tower_Theatre_-_Oklahoma_City,_OK",2024-01-24,Hair Match,0.627735162694767,0.4656369169151009
 "2024-04-09_-_Kalamazoo_State_Theatre_-_Kalamazoo,_MI",2024-04-09,Murder at the 18th St. Garage,0.6279068427715429,0.4653634630530953
 "2026-05-21_-_Newport_Music_Hall_-_Columbus,_OH",2026-05-21,Cry for Judas,0.628019813208569,0.46518356331644595
-"2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,Your Bandage,0.628053777032528,0.4651294839627662
 "2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,Fishing Boat,0.628053777032528,0.4651294839627662
+"2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,Your Bandage,0.628053777032528,0.4651294839627662
 "2026-04-11_-_Meow_Nui_-_Wellington,_NZ",2026-04-11,Younger,0.6282234814150063,0.46485931369204064
 "2023-02-16_-_Water_Street_Music_Hall_-_Rochester,_NY",2023-02-16,Transcendental Youth (Song),0.6287243104700717,0.4640624165021925
 "2023-07-14_-_Liberty_Hall_-_Lawrence,_KS",2023-07-14,Tidal Wave,0.6289537929938239,0.46369748603919575
@@ -3552,8 +3575,8 @@ show_id,date,song_key,p_model,surprisal
 "2025-08-06_-_The_Broadberry_-_Richmond,_VA",2025-08-06,New Britain,0.6490872533672009,0.43218812853007527
 "2024-07-26_-_Agora_Theatre_-_Cleveland,_OH",2024-07-26,The Diaz Brothers,0.6492683896520658,0.43190910438593727
 "2026-04-13_-_Metro_Theatre_-_Sydney,_AU",2026-04-13,Younger,0.6493686025336836,0.4317547689058613
-"2026-08-17_-_Town_Ballroom_-_Buffalo,_NY",2026-08-17,Days (song),0.6495641789988091,0.431453634821967
 "2026-08-17_-_Town_Ballroom_-_Buffalo,_NY",2026-08-17,Through This Fire,0.6495641789988091,0.431453634821967
+"2026-08-17_-_Town_Ballroom_-_Buffalo,_NY",2026-08-17,Days (song),0.6495641789988091,0.431453634821967
 "2026-08-17_-_Town_Ballroom_-_Buffalo,_NY",2026-08-17,Candlebox,0.6495641789988091,0.431453634821967
 "2023-12-10_-_Thunderbird_Music_Hall_-_Pittsburgh,_PA",2023-12-10,Before I Got There,0.6496866430942564,0.43126511988131433
 "2025-07-26_-_MASS_MoCA_-_North_Adams,_MA",2025-07-26,Up the Wolves,0.6500957419657825,0.43063563160737356
@@ -3699,8 +3722,8 @@ show_id,date,song_key,p_model,surprisal
 "2025-08-03_-_Canoe_Place_Inn_-_Hampton_Bays,_NY",2025-08-03,Lakeside View Apartments Suite,0.6843643775041922,0.379264787552792
 "2025-08-12_-_Criterion_Theatre_-_Bar_Harbor,_ME",2025-08-12,New Zion,0.6847161235881999,0.3787509447342486
 "2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,You Were Cool,0.684821711623109,0.37859674960008927
-"2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Fishing Boat,0.6849660966779864,0.3783859358455251
 "2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Your Bandage,0.6849660966779864,0.3783859358455251
+"2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Fishing Boat,0.6849660966779864,0.3783859358455251
 "2024-01-28_-_El_Rey_Theater_-_Albuquerque,_NM",2024-01-28,Up the Wolves,0.6853726248065802,0.37779261080238624
 "2024-01-31_-_Rialto_Theatre_-_Tucson,_AZ",2024-01-31,Song for Lonely Giants,0.6858133628204206,0.3771497541323271
 "2026-05-30_-_40_Watt_Club_-_Athens,_GA",2026-05-30,Harlem Roulette,0.6866148964926964,0.37598170216608784
@@ -3911,12 +3934,12 @@ show_id,date,song_key,p_model,surprisal
 "2026-08-21_-_The_NorVa_-_Norfolk,_VA",2026-08-21,Cadaver Sniffing Dog,0.7382877975985973,0.30342156075426846
 "2024-02-01_-_Orpheum_Theater_-_Flagstaff,_AZ",2024-02-01,Heretic Pride (Song),0.73830849735613,0.303393523629152
 "2025-08-08_-_Infinity_Hall_-_Hartford,_CT",2025-08-08,Bones Don't Rust,0.7385040624246763,0.303128676112256
-"2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Candlebox,0.73894202863414,0.3025358068022449
-"2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Days (song),0.73894202863414,0.3025358068022449
 "2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Through This Fire,0.73894202863414,0.3025358068022449
+"2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Days (song),0.73894202863414,0.3025358068022449
+"2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Candlebox,0.73894202863414,0.3025358068022449
 "2024-01-31_-_Rialto_Theatre_-_Tucson,_AZ",2024-01-31,Clemency for the Wizard King,0.7397598574257586,0.30142966244317343
-"2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Days (song),0.7399920393981512,0.3011158504118507
 "2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Through This Fire,0.7399920393981512,0.3011158504118507
+"2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Days (song),0.7399920393981512,0.3011158504118507
 "2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Candlebox,0.7399920393981512,0.3011158504118507
 "2023-12-02_-_The_Queen_-_Wilmington,_DE",2023-12-02,Dark in Here (song),0.7405546821933945,0.3003558030399937
 "2026-04-19_-_Freo.Social_-_Fremantle,_AU",2026-04-19,Younger,0.7406556860367014,0.3002194228935542
@@ -3985,8 +4008,8 @@ show_id,date,song_key,p_model,surprisal
 "2023-10-09_-_Martin_Woldson_Theater_at_The_Fox_-_Spokane,_WA",2023-10-09,The Slow Parts on Death Metal Albums,0.7575085336561136,0.2777204761094435
 "2024-12-04_-_Victory_North_-_Savannah,_GA",2024-12-04,Water Tower,0.7575292507823839,0.27769312744991254
 "2023-06-03_-_Stubb's_Waller_Creek_Amphitheater_-_Austin,_TX",2023-06-03,Lizard Suit,0.7577172940494569,0.2774449259032009
-"2026-08-22_-_Durham_Performing_Arts_Center_-_Durham,_NC",2026-08-22,Candlebox,0.7592250423818814,0.2754570470066558
 "2026-08-22_-_Durham_Performing_Arts_Center_-_Durham,_NC",2026-08-22,Days (song),0.7592250423818814,0.2754570470066558
+"2026-08-22_-_Durham_Performing_Arts_Center_-_Durham,_NC",2026-08-22,Candlebox,0.7592250423818814,0.2754570470066558
 "2026-05-30_-_40_Watt_Club_-_Athens,_GA",2026-05-30,Armies of the Lord,0.7598345175418749,0.2746546094870527
 "2024-04-19_-_The_Stiefel_Theatre_-_Salina,_KS",2024-04-19,Extraction Point,0.7598467949434696,0.27463845162356637
 "2024-04-20_-_Delmar_Hall_-_Saint_Louis,_MO",2024-04-20,Bell Swamp Connection,0.759900639703483,0.2745675914808764
@@ -3997,8 +4020,8 @@ show_id,date,song_key,p_model,surprisal
 "2024-12-11_-_Antone's_Nightclub_-_Austin,_TX",2024-12-11,Idylls of the King,0.7613112886670694,0.272712952634537
 "2026-10-16_-_Albert_Hall_-_Manchester,_England",2026-10-16,Younger,0.7619357877030821,0.27189299495243857
 "2025-08-01_-_Stone_Pony_Summer_Stage_-_Asbury_Park,_NJ",2025-08-01,The Young Thousands,0.7638378676187684,0.2693997274951197
-"2026-08-21_-_The_NorVa_-_Norfolk,_VA",2026-08-21,Candlebox,0.7638789592629455,0.2693459326511225
 "2026-08-21_-_The_NorVa_-_Norfolk,_VA",2026-08-21,Days (song),0.7638789592629455,0.2693459326511225
+"2026-08-21_-_The_NorVa_-_Norfolk,_VA",2026-08-21,Candlebox,0.7638789592629455,0.2693459326511225
 "2025-09-18_-_Ponte_Vedra_Concert_Hall_-_Ponte_Vedra_Beach,_FL",2025-09-18,New Britain,0.7640525975015143,0.2691186472880477
 "2025-10-01_-_The_Loud_-_Huntington,_WV",2025-10-01,Let Me Bathe in Demonic Light,0.7640961466174595,0.2690616513756739
 "2026-05-29_-_Neighborhood_Theatre_-_Charlotte,_NC",2026-05-29,Fishing Boat,0.7641003513264741,0.2690561485374979
@@ -4100,8 +4123,8 @@ show_id,date,song_key,p_model,surprisal
 "2023-04-20_-_Union_Transfer_-_Philadelphia,_PA",2023-04-20,Incandescent Ruins,0.7943777691566856,0.23019615108800598
 "2024-12-04_-_Victory_North_-_Savannah,_GA",2024-12-04,Before I Got There,0.7944440041883726,0.2301127747989387
 "2025-09-27_-_The_Salt_Shed_-_Chicago,_IL",2025-09-27,Great Pirates,0.7946480653343774,0.22985594745577823
-"2026-05-23_-_The_Vogue_-_Indianapolis,_IN",2026-05-23,For the Portuguese Goth Metal Bands,0.794875504245367,0.22956977502412068
 "2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Last Day,0.794875504245367,0.22956977502412068
+"2026-05-23_-_The_Vogue_-_Indianapolis,_IN",2026-05-23,For the Portuguese Goth Metal Bands,0.794875504245367,0.22956977502412068
 "2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Sax Rohmer Number 1,0.795009762007498,0.22940088514848017
 "2025-10-03_-_Ardmore_Music_Hall_-_Ardmore,_PA",2025-10-03,Great Pirates,0.7950374735622928,0.22936602888235455
 "2026-10-23_-_Bristol_Beacon_-_Bristol,_England",2026-10-23,Younger,0.7951271423938082,0.22925324957546936
@@ -4591,15 +4614,15 @@ show_id,date,song_key,p_model,surprisal
 "2023-10-07_-_Ace_Of_Spades_-_Sacramento,_CA",2023-10-07,This Year,0.890330003022042,0.11616309506913636
 "2025-12-10_-_The_Fillmore_-_San_Francisco,_CA",2025-12-10,Peru,0.890349892734114,0.11614075561091006
 "2023-03-31_-_Walker_Theatre_-_Chattanooga,_TN",2023-03-31,No Children,0.8903657216793904,0.11612297742651194
+"2025-12-10_-_The_Fillmore_-_San_Francisco,_CA",2025-12-10,Your Bandage,0.8903786776297299,0.11610842626426236
 "2025-12-10_-_The_Fillmore_-_San_Francisco,_CA",2025-12-10,Fishing Boat,0.8903786776297299,0.11610842626426236
 "2025-12-10_-_The_Fillmore_-_San_Francisco,_CA",2025-12-10,Cold at Night,0.8903786776297299,0.11610842626426236
-"2025-12-10_-_The_Fillmore_-_San_Francisco,_CA",2025-12-10,Your Bandage,0.8903786776297299,0.11610842626426236
 "2023-08-05_-_Citizens_House_of_Blues_-_Boston,_MA",2023-08-05,No Children,0.8903875538600201,0.11609845726312866
 "2023-04-20_-_Union_Transfer_-_Philadelphia,_PA",2023-04-20,No Children,0.8903909832809856,0.11609460566575816
-"2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Fresh Tattoo,0.8905457504217377,0.11592080146686352
-"2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Murder at the 18th St. Garage,0.8905457504217377,0.11592080146686352
 "2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Jenny III,0.8905457504217377,0.11592080146686352
+"2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Murder at the 18th St. Garage,0.8905457504217377,0.11592080146686352
 "2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Cleaning Crew,0.8905457504217377,0.11592080146686352
+"2023-10-05_-_August_Hall_-_San_Francisco,_CA",2023-10-05,Fresh Tattoo,0.8905457504217377,0.11592080146686352
 "2023-04-23_-_Cat's_Cradle_-_Carrboro,_NC",2023-04-23,No Children,0.8905470693177776,0.11591932047044905
 "2024-05-24_-_Barrowland,_Glasgow,_Scotland",2024-05-24,No Children,0.8905491485612592,0.1159169856797053
 "2023-12-07_-_Town_Ballroom_-_Buffalo,_NY",2023-12-07,No Children,0.8905520017607153,0.1159137818196039
@@ -4609,9 +4632,9 @@ show_id,date,song_key,p_model,surprisal
 "2023-04-04_-_Chelsea's_Live_-_Baton_Rouge,_LA",2023-04-04,Up the Wolves,0.8907619067262481,0.11567810750582425
 "2023-12-05_-_Higher_Ground_Ballroom_-_South_Burlington,_VT",2023-12-05,No Children,0.8907931774604515,0.11564300251863169
 "2024-12-05_-_The_Floridian_Social_-_St._Petersburg,_FL",2024-12-05,No Children,0.8908202181302717,0.11561264725762033
-"2023-10-06_-_August_Hall_-_San_Francisco,_CA",2023-10-06,Fresh Tattoo,0.8908525972636304,0.1155763003671222
-"2023-10-06_-_August_Hall_-_San_Francisco,_CA",2023-10-06,Murder at the 18th St. Garage,0.8908525972636304,0.1155763003671222
 "2023-10-06_-_August_Hall_-_San_Francisco,_CA",2023-10-06,Cleaning Crew,0.8908525972636304,0.1155763003671222
+"2023-10-06_-_August_Hall_-_San_Francisco,_CA",2023-10-06,Murder at the 18th St. Garage,0.8908525972636304,0.1155763003671222
+"2023-10-06_-_August_Hall_-_San_Francisco,_CA",2023-10-06,Fresh Tattoo,0.8908525972636304,0.1155763003671222
 "2026-10-22_-_Hackney_Church_-_London,_England",2026-10-22,This Year,0.8909578091752349,0.11545820484882621
 "2024-12-01_-_The_Walker_Theatre_-_Chattanooga,_TN",2024-12-01,No Children,0.8910184158096569,0.11539018302721536
 "2025-12-06_-_Treefort_Music_Hall_-_Boise,_ID",2025-12-06,This Year,0.8910464851414686,0.11535868099628598
@@ -4627,28 +4650,28 @@ show_id,date,song_key,p_model,surprisal
 "2023-07-13_-_The_Vanguard_-_Tulsa,_OK",2023-07-13,No Children,0.8917263040729442,0.11459602748425203
 "2023-12-02_-_The_Queen_-_Wilmington,_DE",2023-12-02,No Children,0.8917816557596218,0.1145339569043141
 "2024-01-19_-_Saturn_-_Birmingham,_AL",2024-01-19,Jenny III,0.8917851073979537,0.11453008641468261
-"2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Crying on Eddie Nash's Grave,0.8918271634235309,0.11448292815470318
-"2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Last Day,0.8918271634235309,0.11448292815470318
 "2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Song for Layne Staley,0.8918271634235309,0.11448292815470318
+"2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Last Day,0.8918271634235309,0.11448292815470318
+"2026-08-09_-_ZooTunes_at_Woodland_Park_Zoo_-_Seattle,_WA",2026-08-09,Crying on Eddie Nash's Grave,0.8918271634235309,0.11448292815470318
 "2025-12-08_-_Revolution_Hall_-_Portland,_OR",2025-12-08,Peru,0.8919724559284097,0.11432002588291895
 "2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Peru,0.8919927498946059,0.11429727435600484
-"2025-12-08_-_Revolution_Hall_-_Portland,_OR",2025-12-08,Your Bandage,0.8920008665428232,0.11428817494203544
 "2025-12-08_-_Revolution_Hall_-_Portland,_OR",2025-12-08,Cold at Night,0.8920008665428232,0.11428817494203544
+"2025-12-08_-_Revolution_Hall_-_Portland,_OR",2025-12-08,Your Bandage,0.8920008665428232,0.11428817494203544
 "2025-12-08_-_Revolution_Hall_-_Portland,_OR",2025-12-08,Fishing Boat,0.8920008665428232,0.11428817494203544
 "2023-10-13_-_Fox_Theater_-_Boulder,_CO",2023-10-13,This Year,0.8920029272117664,0.11428586477997135
-"2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Fishing Boat,0.8920211558179255,0.11426542939870817
-"2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Cold at Night,0.8920211558179255,0.11426542939870817
 "2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Your Bandage,0.8920211558179255,0.11426542939870817
+"2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Cold at Night,0.8920211558179255,0.11426542939870817
+"2025-12-03_-_Neptune_Theatre_-_Seattle,_WA",2025-12-03,Fishing Boat,0.8920211558179255,0.11426542939870817
 "2025-12-08_-_Revolution_Hall_-_Portland,_OR",2025-12-08,This Year,0.8920524226044816,0.11423037839303504
 "2026-08-22_-_Durham_Performing_Arts_Center_-_Durham,_NC",2026-08-22,Crying on Eddie Nash's Grave,0.8920850569910408,0.11419379557704012
-"2023-12-03_-_Aura_-_Portland,_ME",2023-12-03,Murder at the 18th St. Garage,0.8921285637862172,0.11414502698265391
 "2023-12-03_-_Aura_-_Portland,_ME",2023-12-03,Fresh Tattoo,0.8921285637862172,0.11414502698265391
+"2023-12-03_-_Aura_-_Portland,_ME",2023-12-03,Murder at the 18th St. Garage,0.8921285637862172,0.11414502698265391
 "2023-04-01_-_Mars_Music_Hall_-_Huntsville,_AL",2023-04-01,Up the Wolves,0.8921967078258548,0.11406864624562699
-"2026-08-10_-_Easy_Street_-_Seattle,_WA",2026-08-10,Song for Layne Staley,0.8922347273100267,0.11402603381073141
 "2026-08-10_-_Easy_Street_-_Seattle,_WA",2026-08-10,Crying on Eddie Nash's Grave,0.8922347273100267,0.11402603381073141
-"2026-08-08_-_Pioneer_Courthouse_Square_-_Portland,_OR",2026-08-08,Song for Layne Staley,0.892242827970622,0.11401695478301106
-"2026-08-08_-_Pioneer_Courthouse_Square_-_Portland,_OR",2026-08-08,Crying on Eddie Nash's Grave,0.892242827970622,0.11401695478301106
+"2026-08-10_-_Easy_Street_-_Seattle,_WA",2026-08-10,Song for Layne Staley,0.8922347273100267,0.11402603381073141
 "2026-08-08_-_Pioneer_Courthouse_Square_-_Portland,_OR",2026-08-08,Last Day,0.892242827970622,0.11401695478301106
+"2026-08-08_-_Pioneer_Courthouse_Square_-_Portland,_OR",2026-08-08,Crying on Eddie Nash's Grave,0.892242827970622,0.11401695478301106
+"2026-08-08_-_Pioneer_Courthouse_Square_-_Portland,_OR",2026-08-08,Song for Layne Staley,0.892242827970622,0.11401695478301106
 "2025-09-27_-_The_Salt_Shed_-_Chicago,_IL",2025-09-27,This Year,0.8922591420003536,0.11399867065667603
 "2023-04-17_-_Phoenix_Concert_Theatre_-_Toronto,_ON",2023-04-17,Up the Wolves,0.8923295135838276,0.11391980476980594
 "2023-12-03_-_Aura_-_Portland,_ME",2023-12-03,This Year,0.8923514951368506,0.11389517117655681
@@ -4658,9 +4681,9 @@ show_id,date,song_key,p_model,surprisal
 "2025-12-09_-_Revolution_Hall_-_Portland,_OR",2025-12-09,Cold at Night,0.8924226015896366,0.11381548999678845
 "2025-12-09_-_Revolution_Hall_-_Portland,_OR",2025-12-09,Fishing Boat,0.8924226015896366,0.11381548999678845
 "2025-12-09_-_Revolution_Hall_-_Portland,_OR",2025-12-09,Your Bandage,0.8924226015896366,0.11381548999678845
+"2025-12-04_-_Neptune_Theatre_-_Seattle,_WA",2025-12-04,Fishing Boat,0.892442821188861,0.11379283327548365
 "2025-12-04_-_Neptune_Theatre_-_Seattle,_WA",2025-12-04,Your Bandage,0.892442821188861,0.11379283327548365
 "2025-12-04_-_Neptune_Theatre_-_Seattle,_WA",2025-12-04,Cold at Night,0.892442821188861,0.11379283327548365
-"2025-12-04_-_Neptune_Theatre_-_Seattle,_WA",2025-12-04,Fishing Boat,0.892442821188861,0.11379283327548365
 "2023-08-09_-_Pioneer_Courthouse_Square_-_Portland,_OR",2023-08-09,Clean Slate,0.8924856253472565,0.11374487151154089
 "2023-12-08_-_Homer_Center_for_the_Arts_-_Homer,_NY",2023-12-08,Cleaning Crew,0.8924975007012429,0.11373156566700571
 "2024-04-19_-_The_Stiefel_Theatre_-_Salina,_KS",2024-04-19,This Year,0.8925291573433032,0.11369609656975617
@@ -4679,9 +4702,9 @@ show_id,date,song_key,p_model,surprisal
 "2024-05-28_-_Primavera_a_la_Ciutat_-_Barcelona,_Spain",2024-05-28,No Children,0.893782962264459,0.11229230479866296
 "2023-06-29_-_Mercury_Ballroom_-_Louisville,_KY",2023-06-29,No Children,0.8938137729243404,0.11225783319857781
 "2025-12-12_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-12,Peru,0.8939567377166681,0.11209789679535215
-"2025-12-12_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-12,Fishing Boat,0.8939846885015155,0.11206663091109015
 "2025-12-12_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-12,Cold at Night,0.8939846885015155,0.11206663091109015
 "2025-12-12_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-12,Your Bandage,0.8939846885015155,0.11206663091109015
+"2025-12-12_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-12,Fishing Boat,0.8939846885015155,0.11206663091109015
 "2023-04-12_-_The_District_-_Sioux_Falls,_SD",2023-04-12,Up the Wolves,0.894052330591855,0.11199097018410356
 "2026-10-07_-_Nalen_-_Stockholm,_Sweden",2026-10-07,This Year,0.8941179988328362,0.11191752277260128
 "2024-05-26_-_Vicar_Street_-_Dublin,_Ireland",2024-05-26,This Year,0.8941372990129809,0.11189593728626862
@@ -4695,13 +4718,13 @@ show_id,date,song_key,p_model,surprisal
 "2026-04-17_-_Forum_Theatre_-_Melbourne,_AU",2026-04-17,This Year,0.8944691976520777,0.11152481189504915
 "2025-12-13_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-13,Peru,0.8944909969369482,0.11150044099519618
 "2024-04-21_-_The_Caverns_-_Pelham,_TN",2024-04-21,This Year,0.8944914156186599,0.11149997292831224
-"2023-10-03_-_The_Belasco_-_Los_Angeles,_CA",2023-10-03,Fresh Tattoo,0.8945126730283084,0.11147620841062954
 "2023-10-03_-_The_Belasco_-_Los_Angeles,_CA",2023-10-03,Cleaning Crew,0.8945126730283084,0.11147620841062954
-"2023-10-03_-_The_Belasco_-_Los_Angeles,_CA",2023-10-03,Murder at the 18th St. Garage,0.8945126730283084,0.11147620841062954
 "2023-10-03_-_The_Belasco_-_Los_Angeles,_CA",2023-10-03,Jenny III,0.8945126730283084,0.11147620841062954
+"2023-10-03_-_The_Belasco_-_Los_Angeles,_CA",2023-10-03,Fresh Tattoo,0.8945126730283084,0.11147620841062954
+"2023-10-03_-_The_Belasco_-_Los_Angeles,_CA",2023-10-03,Murder at the 18th St. Garage,0.8945126730283084,0.11147620841062954
+"2025-12-13_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-13,Cold at Night,0.8945188235180515,0.11146933263482016
 "2025-12-13_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-13,Fishing Boat,0.8945188235180515,0.11146933263482016
 "2025-12-13_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-13,Your Bandage,0.8945188235180515,0.11146933263482016
-"2025-12-13_-_Teragram_Ballroom_-_Los_Angeles,_CA",2025-12-13,Cold at Night,0.8945188235180515,0.11146933263482016
 "2023-12-08_-_Homer_Center_for_the_Arts_-_Homer,_NY",2023-12-08,No Children,0.8945321008893584,0.11145448971321735
 "2026-10-08_-_Vulkan_Arena_-_Oslo,_Norway",2026-10-08,This Year,0.8945467656444956,0.1114380960757854
 "2026-10-12_-_Pop_Seasons_at_Christianskirche_-_Hamburg,_Germany",2026-10-12,Crying on Eddie Nash's Grave,0.8945814930323976,0.11139927561924413
@@ -4729,8 +4752,8 @@ show_id,date,song_key,p_model,surprisal
 "2026-08-20_-_Mickey's_Black_Box_-_Lititz,_PA",2026-08-20,Charlie Sheen Reaches Out to the Feds,0.8959264097918531,0.10989700130895348
 "2023-12-12_-_Georgia_Theatre_-_Athens,_GA",2023-12-12,This Year,0.8959981416774305,0.10981694003008223
 "2023-12-15_-_The_Bier_Hall_at_Intuition_Ale_Works_-_Jacksonville,_FL",2023-12-15,Jenny III,0.8960536653305968,0.10975497345861712
-"2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,Need More Bandages,0.8960873527965857,0.10971737879876381
 "2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,Charlie Sheen Reaches Out to the Feds,0.8960873527965857,0.10971737879876381
+"2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,Need More Bandages,0.8960873527965857,0.10971737879876381
 "2025-09-22_-_Mercury_Ballroom_-_Louisville,_KY",2025-09-22,This Year,0.8960984931327136,0.10970494667722533
 "2026-10-13_-_De_Centrale_-_Ghent,_BE",2026-10-13,This Year,0.8961798964141221,0.10961410891235662
 "2026-05-19_-_Citizens_House_of_Blues_-_Boston,_MA",2026-05-19,This Year,0.8961935867148938,0.1095988327426288
@@ -4791,11 +4814,11 @@ show_id,date,song_key,p_model,surprisal
 "2024-02-01_-_Orpheum_Theater_-_Flagstaff,_AZ",2024-02-01,No Children,0.8992047682580342,0.10624449707870716
 "2024-08-01_-_Citizens_House_of_Blues_-_Boston,_MA",2024-08-01,This Year,0.8992374781264255,0.10620812130021254
 "2025-08-06_-_The_Broadberry_-_Richmond,_VA",2025-08-06,Broken To Begin With,0.8992895177920491,0.10615025209307109
-"2026-05-21_-_Newport_Music_Hall_-_Columbus,_OH",2026-05-21,Need More Bandages,0.8993124068787735,0.10612480000563408
 "2026-05-21_-_Newport_Music_Hall_-_Columbus,_OH",2026-05-21,Charlie Sheen Reaches Out to the Feds,0.8993124068787735,0.10612480000563408
+"2026-05-21_-_Newport_Music_Hall_-_Columbus,_OH",2026-05-21,Need More Bandages,0.8993124068787735,0.10612480000563408
 "2025-10-02_-_Water_Street_Music_Hall_-_Rochester,_NY",2025-10-02,This Year,0.8997268823599278,0.10566402575688161
-"2023-12-10_-_Thunderbird_Music_Hall_-_Pittsburgh,_PA",2023-12-10,Fresh Tattoo,0.89986767746499,0.10550755150596687
 "2023-12-10_-_Thunderbird_Music_Hall_-_Pittsburgh,_PA",2023-12-10,Murder at the 18th St. Garage,0.89986767746499,0.10550755150596687
+"2023-12-10_-_Thunderbird_Music_Hall_-_Pittsburgh,_PA",2023-12-10,Fresh Tattoo,0.89986767746499,0.10550755150596687
 "2026-05-23_-_The_Vogue_-_Indianapolis,_IN",2026-05-23,Charlie Sheen Reaches Out to the Feds,0.9000989815783875,0.10525054217358991
 "2026-08-15_-_Rock_&_Roll_Hall_of_Fame_-_Cleveland,_OH",2026-08-15,Crying on Eddie Nash's Grave,0.9000989815783875,0.10525054217358991
 "2024-10-15_-_Bluebird_Nightclub_-_Bloomington,_IN",2024-10-15,This Year,0.9001025115934687,0.1052466203736197
@@ -4851,16 +4874,16 @@ show_id,date,song_key,p_model,surprisal
 "2023-12-02_-_The_Queen_-_Wilmington,_DE",2023-12-02,Murder at the 18th St. Garage,0.9030950464578837,0.10192747478318655
 "2024-01-26_-_Lowbrow_Palace_-_El_Paso,_TX",2024-01-26,This Year,0.9031456103143862,0.10187148683238263
 "2024-12-04_-_Victory_North_-_Savannah,_GA",2024-12-04,This Year,0.9031483307889023,0.10186847461553995
-"2026-05-31_-_Spoleto_Festival_-_Charleston,_SC",2026-05-31,Charlie Sheen Reaches Out to the Feds,0.9032608168362919,0.10174393356382658
 "2025-08-10_-_Fete_Music_Hall_-_Providence,_RI",2025-08-10,Broken To Begin With,0.9032608168362919,0.10174393356382658
+"2026-05-31_-_Spoleto_Festival_-_Charleston,_SC",2026-05-31,Charlie Sheen Reaches Out to the Feds,0.9032608168362919,0.10174393356382658
 "2025-12-06_-_Treefort_Music_Hall_-_Boise,_ID",2025-12-06,Peru,0.9032681785286595,0.10173578346782866
 "2024-01-31_-_Rialto_Theatre_-_Tucson,_AZ",2024-01-31,Shirtless in Hamburg,0.903271859187258,0.10173170865241163
 "2026-08-19_-_Higher_Ground_-_South_Burlington,_VT",2026-08-19,Crying on Eddie Nash's Grave,0.903275539720804,0.10172763399204217
-"2023-10-13_-_Fox_Theater_-_Boulder,_CO",2023-10-13,Murder at the 18th St. Garage,0.9032792201293004,0.101723559486715
 "2023-10-13_-_Fox_Theater_-_Boulder,_CO",2023-10-13,Fresh Tattoo,0.9032792201293004,0.101723559486715
+"2023-10-13_-_Fox_Theater_-_Boulder,_CO",2023-10-13,Murder at the 18th St. Garage,0.9032792201293004,0.101723559486715
 "2024-04-15_-_Washington's_-_Fort_Collins,_CO",2024-04-15,From the Nebraska Plant,0.9032829004127503,0.10171948513642498
-"2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Need More Bandages,0.9032939405128526,0.10170726301572425
 "2025-12-06_-_Treefort_Music_Hall_-_Boise,_ID",2025-12-06,Fishing Boat,0.9032939405128526,0.10170726301572425
+"2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Need More Bandages,0.9032939405128526,0.10170726301572425
 "2025-12-06_-_Treefort_Music_Hall_-_Boise,_ID",2025-12-06,Your Bandage,0.9032939405128526,0.10170726301572425
 "2025-12-06_-_Treefort_Music_Hall_-_Boise,_ID",2025-12-06,Cold at Night,0.9032939405128526,0.10170726301572425
 "2026-05-22_-_Bell's_Beer_Garden_-_Kalamazoo,_MI",2026-05-22,Charlie Sheen Reaches Out to the Feds,0.9032939405128526,0.10170726301572425
@@ -4886,19 +4909,19 @@ show_id,date,song_key,p_model,surprisal
 "2024-10-11_-_The_Egg_-_Albany,_NY",2024-10-11,This Year,0.9044059483466367,0.10047696148071582
 "2023-12-05_-_Higher_Ground_Ballroom_-_South_Burlington,_VT",2023-12-05,Fresh Tattoo,0.9045446534439181,0.10032360726815086
 "2023-12-05_-_Higher_Ground_Ballroom_-_South_Burlington,_VT",2023-12-05,Murder at the 18th St. Garage,0.9045446534439181,0.10032360726815086
-"2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Peru,0.9047299937274705,0.10011872926967727
 "2026-05-28_-_Manchester_Music_Hall_-_Lexington,_KY",2026-05-28,Charlie Sheen Reaches Out to the Feds,0.9047299937274705,0.10011872926967727
+"2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Peru,0.9047299937274705,0.10011872926967727
 "2025-12-01_-_The_Wilma_-_Missoula,_MT",2025-12-01,Peru,0.9047445165955696,0.10010267724129382
 "2023-10-10_-_The_Knitting_Factory_-_Boise,_ID",2023-10-10,Murder at the 18th St. Garage,0.9047481470030867,0.10009866461655088
 "2023-10-10_-_The_Knitting_Factory_-_Boise,_ID",2023-10-10,Fresh Tattoo,0.9047481470030867,0.10009866461655088
-"2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Cold at Night,0.9047554074467332,0.10009063982585212
 "2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Your Bandage,0.9047554074467332,0.10009063982585212
+"2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Cold at Night,0.9047554074467332,0.10009063982585212
 "2025-12-05_-_Knitting_Factory_-_Spokane,_WA",2025-12-05,Fishing Boat,0.9047554074467332,0.10009063982585212
 "2024-04-09_-_Kalamazoo_State_Theatre_-_Kalamazoo,_MI",2024-04-09,From the Nebraska Plant,0.9047626673952172,0.10008261564683461
-"2024-01-20_-_Chelsea's_Live_-_Baton_Rouge,_LA",2024-01-20,Shirtless in Hamburg,0.9047699268485635,0.10007459207945653
-"2025-12-01_-_The_Wilma_-_Missoula,_MT",2025-12-01,Cold at Night,0.9047699268485635,0.10007459207945653
-"2025-12-01_-_The_Wilma_-_Missoula,_MT",2025-12-01,Your Bandage,0.9047699268485635,0.10007459207945653
 "2025-12-01_-_The_Wilma_-_Missoula,_MT",2025-12-01,Fishing Boat,0.9047699268485635,0.10007459207945653
+"2025-12-01_-_The_Wilma_-_Missoula,_MT",2025-12-01,Your Bandage,0.9047699268485635,0.10007459207945653
+"2025-12-01_-_The_Wilma_-_Missoula,_MT",2025-12-01,Cold at Night,0.9047699268485635,0.10007459207945653
+"2024-01-20_-_Chelsea's_Live_-_Baton_Rouge,_LA",2024-01-20,Shirtless in Hamburg,0.9047699268485635,0.10007459207945653
 "2023-06-29_-_Mercury_Ballroom_-_Louisville,_KY",2023-06-29,This Year,0.9049360910844102,0.09989095536203714
 "2025-07-26_-_MASS_MoCA_-_North_Adams,_MA",2025-07-26,This Year,0.9050571630221835,0.09975717371652083
 "2025-07-27_-_Arrowood_Farms_-_Accord,_NY",2025-07-27,This Year,0.9051060652462503,0.0997031429823694
@@ -4919,8 +4942,8 @@ show_id,date,song_key,p_model,surprisal
 "2023-02-18_-_Manchester_Music_Hall_-_Lexington,_KY",2023-02-18,This Year,0.9061144309145841,0.09858967747703457
 "2023-02-19_-_The_Radio_Room_-_Greenville,_SC",2023-02-19,This Year,0.9061908006246,0.09850539839563915
 "2023-03-31_-_Walker_Theatre_-_Chattanooga,_TN",2023-03-31,This Year,0.9062160106377237,0.0984775790198029
-"2023-12-15_-_The_Bier_Hall_at_Intuition_Ale_Works_-_Jacksonville,_FL",2023-12-15,Murder at the 18th St. Garage,0.9062673712923294,0.09842090467439213
 "2023-12-15_-_The_Bier_Hall_at_Intuition_Ale_Works_-_Jacksonville,_FL",2023-12-15,Fresh Tattoo,0.9062673712923294,0.09842090467439213
+"2023-12-15_-_The_Bier_Hall_at_Intuition_Ale_Works_-_Jacksonville,_FL",2023-12-15,Murder at the 18th St. Garage,0.9062673712923294,0.09842090467439213
 "2023-04-01_-_Mars_Music_Hall_-_Huntsville,_AL",2023-04-01,This Year,0.9062897558202534,0.09839620528413255
 "2023-04-04_-_Chelsea's_Live_-_Baton_Rouge,_LA",2023-04-04,This Year,0.9064290980849997,0.09824246686549076
 "2025-08-08_-_Infinity_Hall_-_Hartford,_CT",2025-08-08,Broken To Begin With,0.9064818574496023,0.09818426283240639
@@ -4929,20 +4952,20 @@ show_id,date,song_key,p_model,surprisal
 "2024-01-30_-_24_Oxford_-_Las_Vegas,_NV",2024-01-30,Shirtless in Hamburg,0.9064889994019614,0.09817638410414982
 "2024-04-13_-_The_City_Center_-_Champaign,_IL",2024-04-13,From the Nebraska Plant,0.9065032818392017,0.09816062845269073
 "2023-10-09_-_Martin_Woldson_Theater_at_The_Fox_-_Spokane,_WA",2023-10-09,Murder at the 18th St. Garage,0.9065068521428052,0.09815668991584903
-"2025-08-01_-_Stone_Pony_Summer_Stage_-_Asbury_Park,_NJ",2025-08-01,Broken To Begin With,0.9065068521428052,0.09815668991584903
 "2023-10-09_-_Martin_Woldson_Theater_at_The_Fox_-_Spokane,_WA",2023-10-09,Fresh Tattoo,0.9065068521428052,0.09815668991584903
+"2025-08-01_-_Stone_Pony_Summer_Stage_-_Asbury_Park,_NJ",2025-08-01,Broken To Begin With,0.9065068521428052,0.09815668991584903
 "2024-01-21_-_Revolution_Music_Room_-_Little_Rock,_AR",2024-01-21,Shirtless in Hamburg,0.9065211321344877,0.0981409372724187
 "2023-04-14_-_Badger_State_-_Green_Bay,_WI",2023-04-14,This Year,0.9065721414662772,0.0980846695309344
 "2023-04-18_-_Empire_Live_-_Albany,_NY",2023-04-18,This Year,0.9067175658196402,0.09792427116426357
 "2023-04-21_-_XL_Live_-_Harrisburg,_PA",2023-04-21,This Year,0.9068009476758945,0.09783231527223106
 "2024-03-02_-_The_Neptune_-_Seattle,_WA",2024-03-02,No Children,0.9073021775880494,0.09727972273443186
 "2024-03-01_-_Noise_Pop_2024_-_Grace_Cathedral_-_San_Francisco,_CA",2024-03-01,No Children,0.9080993269373249,0.09640151546345445
-"2023-12-13_-_Vinyl_Music_Hall_-_Penascola,_FL",2023-12-13,Fresh Tattoo,0.90843235862892,0.09603484782096569
 "2023-12-13_-_Vinyl_Music_Hall_-_Penascola,_FL",2023-12-13,Murder at the 18th St. Garage,0.90843235862892,0.09603484782096569
-"2023-12-08_-_Homer_Center_for_the_Arts_-_Homer,_NY",2023-12-08,Murder at the 18th St. Garage,0.9084498778221933,0.09601556292409964
+"2023-12-13_-_Vinyl_Music_Hall_-_Penascola,_FL",2023-12-13,Fresh Tattoo,0.90843235862892,0.09603484782096569
 "2023-12-08_-_Homer_Center_for_the_Arts_-_Homer,_NY",2023-12-08,Fresh Tattoo,0.9084498778221933,0.09601556292409964
-"2023-12-06_-_Infinity_Hall_-_Hartford,_CT",2023-12-06,Murder at the 18th St. Garage,0.9084568846555239,0.09600784999851063
+"2023-12-08_-_Homer_Center_for_the_Arts_-_Homer,_NY",2023-12-08,Murder at the 18th St. Garage,0.9084498778221933,0.09601556292409964
 "2023-12-06_-_Infinity_Hall_-_Hartford,_CT",2023-12-06,Fresh Tattoo,0.9084568846555239,0.09600784999851063
+"2023-12-06_-_Infinity_Hall_-_Hartford,_CT",2023-12-06,Murder at the 18th St. Garage,0.9084568846555239,0.09600784999851063
 "2025-09-20_-_Pisgah_Brewing_Company_-_Black_Mountain,_NC",2025-09-20,Broken To Begin With,0.9084849071667318,0.09597700419889693
 "2025-09-19_-_The_Windjammer_-_Isle_of_Palms,_SC",2025-09-19,Broken To Begin With,0.9084884094381965,0.09597314913791974
 "2025-09-18_-_Ponte_Vedra_Concert_Hall_-_Ponte_Vedra_Beach,_FL",2025-09-18,Broken To Begin With,0.9084919115891299,0.09596929422447588
@@ -4953,23 +4976,23 @@ show_id,date,song_key,p_model,surprisal
 "2024-01-28_-_El_Rey_Theater_-_Albuquerque,_NM",2024-01-28,Shirtless in Hamburg,0.90864938368202,0.09579597573384
 "2024-01-27_-_The_Liberty_-_Roswell,_NM",2024-01-27,Shirtless in Hamburg,0.9086528802918926,0.0957921276014275
 "2025-08-03_-_Canoe_Place_Inn_-_Hampton_Bays,_NY",2025-08-03,Broken To Begin With,0.9086528802918926,0.0957921276014275
-"2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Peru,0.9086563767813809,0.0957882796163092
-"2025-08-02_-_Concerts_at_Point_of_the_Bluff_-_Hammondsport,_NY",2025-08-02,Broken To Begin With,0.9086563767813809,0.0957882796163092
 "2024-01-26_-_Lowbrow_Palace_-_El_Paso,_TX",2024-01-26,Shirtless in Hamburg,0.9086563767813809,0.0957882796163092
+"2025-08-02_-_Concerts_at_Point_of_the_Bluff_-_Hammondsport,_NY",2025-08-02,Broken To Begin With,0.9086563767813809,0.0957882796163092
+"2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Peru,0.9086563767813809,0.0957882796163092
 "2024-04-12_-_Palace_Theatre_-_Saint_Paul,_MN",2024-04-12,From the Nebraska Plant,0.9086598731504874,0.09578443177848064
 "2023-10-07_-_Ace_Of_Spades_-_Sacramento,_CA",2023-10-07,Fresh Tattoo,0.9086668655275685,0.09577673654467118
 "2023-10-07_-_Ace_Of_Spades_-_Sacramento,_CA",2023-10-07,Murder at the 18th St. Garage,0.9086668655275685,0.09577673654467118
 "2025-07-29_-_Archer_Music_Hall_-_Allentown,_PA",2025-07-29,Broken To Begin With,0.9086703615355494,0.09577288914868014
-"2024-04-08_-_Victory_Theatre_-_Evansville,_IN",2024-04-08,From the Nebraska Plant,0.9086738574231609,0.09576904189995858
 "2025-09-20_-_Pisgah_Brewing_Company_-_Black_Mountain,_NC",2025-09-20,Great Pirates,0.9086738574231609,0.09576904189995858
+"2024-04-08_-_Victory_Theatre_-_Evansville,_IN",2024-04-08,From the Nebraska Plant,0.9086738574231609,0.09576904189995858
 "2025-07-27_-_Arrowood_Farms_-_Accord,_NY",2025-07-27,Broken To Begin With,0.9086773531904065,0.09576519479850096
 "2025-09-19_-_The_Windjammer_-_Isle_of_Palms,_SC",2025-09-19,Great Pirates,0.9086773531904065,0.09576519479850096
-"2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Cold at Night,0.9086808488372893,0.09576134784430246
-"2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Your Bandage,0.9086808488372893,0.09576134784430246
 "2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Fishing Boat,0.9086808488372893,0.09576134784430246
-"2025-07-26_-_MASS_MoCA_-_North_Adams,_MA",2025-07-26,Broken To Begin With,0.9086808488372893,0.09576134784430246
+"2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Your Bandage,0.9086808488372893,0.09576134784430246
+"2025-11-30_-_The_ELM_-_Bozeman,_MT",2025-11-30,Cold at Night,0.9086808488372893,0.09576134784430246
 "2025-09-18_-_Ponte_Vedra_Concert_Hall_-_Ponte_Vedra_Beach,_FL",2025-09-18,Great Pirates,0.9086808488372893,0.09576134784430246
 "2025-09-18_-_Ponte_Vedra_Concert_Hall_-_Ponte_Vedra_Beach,_FL",2025-09-18,Going to Bogota,0.9086808488372893,0.09576134784430246
+"2025-07-26_-_MASS_MoCA_-_North_Adams,_MA",2025-07-26,Broken To Begin With,0.9086808488372893,0.09576134784430246
 "2024-03-01_-_Noise_Pop_2024_-_Grace_Cathedral_-_San_Francisco,_CA",2024-03-01,This Year,0.9114064480502904,0.09276632529227054
 "2024-03-03_-_Aladdin_Theater_-_Portland,_OR",2024-03-03,No Children,0.9115614210035349,0.09259630259878415
 "2024-03-02_-_The_Neptune_-_Seattle,_WA",2024-03-02,This Year,0.9144002005508899,0.08948694717644003

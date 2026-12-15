@@ -298,6 +298,7 @@ show_id,date,tour,n_candidates,n_played,mean_surprisal_played_bits,cross_entropy
 "2024-05-22_-_Roundhouse_-_London,_England",2024-05-22,European Tour 2024,665.0,20.0,2.9265876013093197,0.1320532742291686
 "2016-12-03_-_The_Pinhook_-_Durham,_NC",2016-12-03,,538.0,21.0,2.9238733527583864,0.14100357400150618
 "2022-05-21_-_The_Sylvee_-_Madison,_WI",2022-05-21,Omu Cani Hypothesis Tour 2022,632.0,25.0,2.9181584304366495,0.15205004962980584
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,,698.0,23.0,2.9178088726122473,0.11982774988031154
 "2015-09-12_-_Maximum_Ames_Festival_-_First_United_Methodist_Church_-_Ames,_IA",2015-09-12,All Roads Lead to Lincoln Solo Mini-Tour 2015,522.0,18.0,2.9171739450683507,0.12839535741108316
 "2006-09-24_-_Pearl_Street_Clubroom_-_Northampton,_MA",2006-09-24,First Fall Tour 2006,339.0,14.0,2.9171631731622427,0.1586872853386631
 "2004-02-10_-_Cafe_Du_Nord_-_San_Francisco,_CA",2004-02-10,Winter Tour 2004,290.0,18.0,2.9044704236801167,0.22132302002293627

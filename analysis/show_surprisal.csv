@@ -472,8 +472,8 @@ show_id,date,tour,n_candidates,n_played,mean_surprisal_played_bits,cross_entropy
 "2011-03-28_-_Bowery_Ballroom_-_New_York,_NY",2011-03-28,Full Fish Moon Tour 2011,449.0,22.0,2.1629035927899025,0.1454424903422575
 "2011-03-29_-_Bowery_Ballroom_-_New_York,_NY",2011-03-29,Full Fish Moon Tour 2011,450.0,20.0,2.001306863958372,0.13690558448156526
 "2011-03-29_-_KEXP_Session_-_Seattle,_WA",2011-03-29,,452.0,4.0,3.926339829145632,0.06064438289680078
-"2011-03-30_-_Soundcheck_-_WNYC_Session_-_New_York,_NY",2011-03-30,,452.0,3.0,2.656976253041302,0.03704317744576411
 "2011-03-30_-_Bowery_Ballroom_-_New_York,_NY",2011-03-30,Full Fish Moon Tour 2011,452.0,20.0,2.5848713616419543,0.1433003656379733
+"2011-03-30_-_Soundcheck_-_WNYC_Session_-_New_York,_NY",2011-03-30,,452.0,3.0,2.656976253041302,0.03704317744576411
 "2011-04-01_-_Paradise_Rock_Club_-_Boston,_MA",2011-04-01,Full Fish Moon Tour 2011,452.0,21.0,2.977048680652996,0.16266375214824455
 "2011-04-02_-_Castaways_-_Ithaca,_NY",2011-04-02,Full Fish Moon Tour 2011,453.0,10.0,1.4171514525289564,0.10583434802921216
 "2011-04-03_-_The_Opera_House_-_Toronto,_Ontario",2011-04-03,Full Fish Moon Tour 2011,453.0,25.0,2.061859564130661,0.14399874369804394
@@ -481,8 +481,8 @@ show_id,date,tour,n_candidates,n_played,mean_surprisal_played_bits,cross_entropy
 "2011-04-05_-_The_Vic_Theatre_-_Chicago,_IL",2011-04-05,Full Fish Moon Tour 2011,453.0,19.0,2.717396553434033,0.13884040682487758
 "2011-04-06_-_Mercy_Lounge_-_Nashville,_TN",2011-04-06,Full Fish Moon Tour 2011,453.0,20.0,1.602838619686461,0.10428586474013858
 "2011-04-07_-_Variety_Playhouse_-_Atlanta,_GA",2011-04-07,Full Fish Moon Tour 2011,453.0,21.0,1.716980986202452,0.1155802026619582
-"2011-04-08_-_WUNC_Session_-_Chapel_Hill,_NC",2011-04-08,,455.0,3.0,5.218325575407607,0.05866119235505569
 "2011-04-08_-_Cat's_Cradle_-_Carrboro,_NC",2011-04-08,Full Fish Moon Tour 2011,453.0,21.0,1.5030117124255757,0.09879280468924968
+"2011-04-08_-_WUNC_Session_-_Chapel_Hill,_NC",2011-04-08,,455.0,3.0,5.218325575407607,0.05866119235505569
 "2011-04-10_-_The_Grey_Eagle_-_Asheville,_NC",2011-04-10,Full Fish Moon Tour 2011,455.0,22.0,2.3702589768716327,0.13630191327473862
 "2011-04-11_-_Wexner_Center_-_Columbus,_OH",2011-04-11,Full Fish Moon Tour 2011,455.0,19.0,1.677527640621677,0.11419963674608516
 "2011-04-12_-_Mr._Smalls_-_Millvale,_PA",2011-04-12,Full Fish Moon Tour 2011,455.0,17.0,1.8697853688216564,0.11737842891844145
@@ -652,8 +652,8 @@ show_id,date,tour,n_candidates,n_played,mean_surprisal_played_bits,cross_entropy
 "2014-04-15_-_Pearl_Street_Ballroom_-_Northampton,_MA",2014-04-15,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,493.0,19.0,4.473089657031724,0.21691638977542377
 "2014-04-16_-_Somerville_Theatre_-_Somerville,_MA",2014-04-16,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,494.0,19.0,2.7419543217130955,0.1781201229388563
 "2014-04-17_-_Club_Helsinki_-_Hudson,_NY",2014-04-17,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,496.0,18.0,2.0170859375083108,0.13662625701575803
-"2014-04-19_-_Laurie's_Planet_of_Sound_-_Chicago,_IL",2014-04-19,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,496.0,8.0,4.911101697013571,0.15847166100163754
 "2014-04-19_-_Old_Town_School_of_Folk_Music_-_Chicago,_IL",2014-04-19,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,496.0,21.0,3.5100764069635217,0.1978184290530226
+"2014-04-19_-_Laurie's_Planet_of_Sound_-_Chicago,_IL",2014-04-19,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,496.0,8.0,4.911101697013571,0.15847166100163754
 "2014-04-20_-_Old_Town_School_of_Folk_Music_-_Chicago,_IL",2014-04-20,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,496.0,21.0,3.0479411037353192,0.17741465995703856
 "2014-04-21_-_Scope_Productions_Presents_First_United_Methodist_Church_-_Iowa_City,_IA",2014-04-21,Ghost Cave Incubation Chamber Solo Non-Tour Tour 2014,496.0,20.0,2.6161523919762706,0.15360211527563872
 "2014-05-02_-_Kresge_Recital_Hall_-_Knox_College_-_Galesburg,_IL",2014-05-02,,496.0,18.0,4.416854333701935,0.1929990255452577
@@ -674,8 +674,8 @@ show_id,date,tour,n_candidates,n_played,mean_surprisal_played_bits,cross_entropy
 "2014-06-27_-_Boys_Rock_for_Girls_Rock_-_Haw_River_Ballroom_-_Saxapahaw,_NC",2014-06-27,,506.0,12.0,3.290638988061373,0.11062348203733942
 "2014-07-25_-_Merge_25_-_Cat's_Cradle_-_Carrboro,_NC",2014-07-25,,506.0,7.0,4.493297157792102,0.07990456873375865
 "2014-11-19_-_NPR's_Ask_Me_Another_-_Carolina_Theatre_-_Durham,_NC",2014-11-19,,507.0,1.0,2.7438473431771104,0.04288411949087828
-"2015-01-24_-_Invite_Them_Up_First_Set_-_SF_Sketchfest_-_San_Francisco,_CA",2015-01-24,,507.0,3.0,4.670097922157291,0.05963822156252954
 "2015-01-24_-_Invite_Them_Up_Second_Set_-_SF_Sketchfest_-_San_Francisco,_CA",2015-01-24,,507.0,3.0,3.9712352953340613,0.051475882979754944
+"2015-01-24_-_Invite_Them_Up_First_Set_-_SF_Sketchfest_-_San_Francisco,_CA",2015-01-24,,507.0,3.0,4.670097922157291,0.05963822156252954
 "2015-01-25_-_Tribute_to_Wurster_and_Scharpling_-_SF_Sketchfest_-_San_Francisco,_CA",2015-01-25,,507.0,1.0,2.4966430923845047,0.03053845884107958
 "2015-03-18_-_Welcome_to_Night_Vale_Selected_Shorts_-_Symphony_Space_-_New_York,_NY",2015-03-18,,508.0,3.0,3.428451038680521,0.043548647707035745
 "2015-03-30_-_A.V._Club_One_Track_Mind_Session_-_Sam's_Quik_Shop_-_Durham,_NC",2015-03-30,,508.0,0.0,,0.024468300767988095
@@ -1355,3 +1355,4 @@ show_id,date,tour,n_candidates,n_played,mean_surprisal_played_bits,cross_entropy
 "2026-11-19_-_The_Fillmore_-_Night_Four:_The_Sunset_Tree_-_San_Francisco,_CA",2026-11-19,,695.0,21.0,4.825349553997665,0.17004517035789765
 "2026-11-20_-_The_Fillmore_-_Night_Five:_Cast_of_Thousands_-_San_Francisco,_CA",2026-11-20,,698.0,18.0,4.618693183444628,0.14948470905771621
 "2026-11-21_-_The_Fillmore_-_Night_Six:_Closers_-_San_Francisco,_CA",2026-11-21,,698.0,20.0,5.152554881535404,0.17675615336256037
+"2026-11-24_-_Walt_Disney_Concert_Hall_-_Los_Angeles,_CA",2026-11-24,,698.0,23.0,2.9178088726122473,0.11982774988031154
